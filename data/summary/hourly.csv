@@ -101,20 +101,20 @@ date,hour,group,readings,points_in_use,points_free,share_in_use,most_in_use_at_o
 2026-12-26,3,"All 22 kW and slower, 5-15 km",2,38,504,0.0701,20
 2026-12-26,3,"All fast, 15-30 km",2,55,1609,0.0331,32
 2026-12-26,3,"All 22 kW and slower, 15-30 km",2,77,1542,0.0476,39
-2026-12-26,4,MAR Shopping: Tesla,1,5,15,0.2500,5
-2026-12-26,4,MAR Shopping: other fast (Galp),1,0,4,0.0000,0
-2026-12-26,4,MAR Shopping: 22 kW and slower (Galp),1,0,54,0.0000,0
-2026-12-26,4,Around MAR Shopping (1.2 km): fast,1,0,23,0.0000,0
-2026-12-26,4,"Parque Nascente, Rio Tinto: Tesla",1,3,12,0.2000,3
-2026-12-26,4,NorteShopping: fast,1,0,5,0.0000,0
-2026-12-26,4,NorteShopping: 22 kW and slower,1,1,26,0.0370,1
-2026-12-26,4,"Continente Matosinhos, next to NorteShopping: fast",1,0,32,0.0000,0
-2026-12-26,4,Around NorteShopping (1.2 km): other fast,1,0,13,0.0000,0
-2026-12-26,4,Espinho: fast,1,0,10,0.0000,0
-2026-12-26,4,Espinho: 22 kW and slower,1,2,12,0.1429,2
-2026-12-26,4,"All fast, 0-5 km",1,0,41,0.0000,0
-2026-12-26,4,"All 22 kW and slower, 0-5 km",1,3,28,0.0968,3
-2026-12-26,4,"All fast, 5-15 km",1,5,284,0.0173,5
-2026-12-26,4,"All 22 kW and slower, 5-15 km",1,16,255,0.0590,16
-2026-12-26,4,"All fast, 15-30 km",1,17,814,0.0205,17
-2026-12-26,4,"All 22 kW and slower, 15-30 km",1,37,771,0.0458,37
+2026-12-26,4,MAR Shopping: Tesla,2,7,33,0.1750,5
+2026-12-26,4,MAR Shopping: other fast (Galp),2,0,8,0.0000,0
+2026-12-26,4,MAR Shopping: 22 kW and slower (Galp),2,0,108,0.0000,0
+2026-12-26,4,Around MAR Shopping (1.2 km): fast,2,0,46,0.0000,0
+2026-12-26,4,"Parque Nascente, Rio Tinto: Tesla",2,5,25,0.1667,3
+2026-12-26,4,NorteShopping: fast,2,0,10,0.0000,0
+2026-12-26,4,NorteShopping: 22 kW and slower,2,2,52,0.0370,1
+2026-12-26,4,"Continente Matosinhos, next to NorteShopping: fast",2,2,62,0.0312,2
+2026-12-26,4,Around NorteShopping (1.2 km): other fast,2,1,24,0.0400,1
+2026-12-26,4,Espinho: fast,2,0,20,0.0000,0
+2026-12-26,4,Espinho: 22 kW and slower,2,4,24,0.1429,2
+2026-12-26,4,"All fast, 0-5 km",2,0,82,0.0000,0
+2026-12-26,4,"All 22 kW and slower, 0-5 km",2,6,56,0.0968,3
+2026-12-26,4,"All fast, 5-15 km",2,10,572,0.0172,5
+2026-12-26,4,"All 22 kW and slower, 5-15 km",2,30,512,0.0554,16
+2026-12-26,4,"All fast, 15-30 km",2,39,1623,0.0235,22
+2026-12-26,4,"All 22 kW and slower, 15-30 km",2,75,1544,0.0463,38

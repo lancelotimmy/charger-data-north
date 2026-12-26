@@ -47,9 +47,9 @@ jobs:
         run: |
           git config user.name "charger-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5 6; do   # keeps trying for several minutes if the network is down
             git fetch -q origin main && git reset -q --hard origin/main
-            python3 track.py || { sleep 20; continue; }
+            python3 track.py || { sleep 60; continue; }
             git add -A data points.csv points_updated.txt REPORT.md stations.csv
             git diff --cached --quiet && exit 0
             git commit -qm "Reading $(date -u +%Y-%m-%dT%H:%MZ)"

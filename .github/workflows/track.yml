@@ -1,7 +1,7 @@
 name: Record charger use
 on:
   schedule:
-    - cron: "11,41 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       rounds:
@@ -21,6 +21,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 355
     steps:
+      - name: Restart the 30-minute loop if it stopped
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          active=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/loop.yml/runs?per_page=20" -q '[.workflow_runs[] | select(.status != "completed")] | length')
+          if [ "$active" = 0 ]; then gh workflow run loop.yml -R "$GITHUB_REPOSITORY" --ref main; echo "Loop started again"; else echo "Loop is running"; fi
       - uses: actions/checkout@v4
       - name: Take readings
         env:

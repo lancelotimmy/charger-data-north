@@ -1,6 +1,6 @@
 # Public EV charger use, northern Portugal
 
-Records the status of every public charge point within 30 km of Espinho, about every 30 minutes, using GitHub Actions.
+Records the status of every public charge point within 30 km of Espinho, about every 30 minutes, using GitHub Actions. Each run of "Record every 30 minutes" waits 29 minutes in the environment `half-hour-pause`, takes one reading and starts the next run. "Record charger use" restarts that loop if it ever stops.
 
 - **[REPORT.md](REPORT.md)**: graphs and results; tables rebuilt every three hours, graphs with every reading
 - **[data/summary/hourly.csv](data/summary/hourly.csv)**: the main table, one row per day, hour and group; the graphs are drawn from it

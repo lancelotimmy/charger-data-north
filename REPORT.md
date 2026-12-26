@@ -1,10 +1,18 @@
 # Public EV charger use around Espinho, Portugal
 
-6 readings on 2 days, 2026-12-25 to 2026-12-26, covering 3 of 24 hours. Updated 26 Dec 2026, 00:53 (Lisbon).
+6 readings on 2 days, 2026-12-25 to 2026-12-26, covering 3 of 24 hours. Updated 26 Dec 2026, 00:58 (Lisbon).
 
 > Too early to draw conclusions: wait for at least 14 days with all 24 hours covered.
 
 In use means charging or occupied. Broken and unknown points are left out. Each hour of the day counts equally.
+
+![Fast chargers: average share in use](data/summary/use_by_site.svg)
+
+![Fast chargers: when they are used](data/summary/use_by_hour.svg)
+
+![Fast chargers: day by day](data/summary/use_by_day.svg)
+
+The graphs use every reading so far, from the [hourly table](data/summary/hourly.csv). The tables below use the last 30 days.
 
 ## By distance
 

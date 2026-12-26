@@ -165,6 +165,14 @@ def report(db):
 {warn}
 In use means charging or occupied. Broken and unknown points are left out. Each hour of the day counts equally.
 
+![Fast chargers: average share in use](data/summary/use_by_site.svg)
+
+![Fast chargers: when they are used](data/summary/use_by_hour.svg)
+
+![Fast chargers: day by day](data/summary/use_by_day.svg)
+
+The graphs use every reading so far, from the [hourly table](data/summary/hourly.csv). The tables below use the last 30 days.
+
 ## By distance
 
 {table(["Area","AC in use","Fast in use","AC charge points"], ringrows)}

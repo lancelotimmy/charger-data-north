@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""One reading: refresh the station list when it is a week old, save the status of every point, rebuild the report every six hours."""
+"""One reading: refresh the station list when it is a week old, save the status of every point, update the hourly table and graphs, rebuild the report every three hours."""
 import datetime as dt, os, sys, time
-import charger, store
+import charger, store, summary
 
 def main():
     stamp = store.HOME/"points_updated.txt"; rows = store.points()
@@ -17,8 +17,8 @@ def main():
     try: got = charger.status(db)
     except Exception as x: charger.log(f"reading failed: {x}"); return 1
     if got: store.add_reading(rows, *got)
-    now = dt.datetime.now(charger.TZ)
-    if os.environ.get("REPORT") == "1" or not (store.HOME/"REPORT.md").exists() or (now.hour % 6 == 0 and now.minute < 30):
-        charger.report(store.open_db(days=30)); charger.log("report rebuilt")
+    summary.update(store.open_db(days=2)); summary.charts()
+    if os.environ.get("REPORT") == "1" or not (store.HOME/"REPORT.md").exists() or summary.due(3):
+        charger.report(store.open_db(days=30)); summary.STAMP.write_text(str(int(time.time()))); charger.log("report rebuilt")
     return 0
 if __name__ == "__main__": sys.exit(main())

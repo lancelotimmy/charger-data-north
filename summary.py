@@ -9,9 +9,9 @@ AREAS = [f"All {k}, {n}" for _, _, n in charger.RINGS for k in ("fast", "22 kW a
 GROUPS = charger.FOCUS+AREAS
 
 def groups(p):
-    kind = "22 kW and slower" if p[9] else "fast"; g = charger.focus(p)
+    kind = "22 kW and slower" if p[9] else "fast"
     ring = next((n for a, b, n in charger.RINGS if a <= p[7] < b or p[7] == b == charger.RADIUS_KM), None)
-    return [x for x in (g, ring and f"All {kind}, {ring}") if x]
+    return charger.focus_groups(p)+([f"All {kind}, {ring}"] if ring else [])
 def read():
     if not FILE.exists(): return []
     with open(FILE, newline="", encoding="utf-8") as h: rows = list(csv.DictReader(h))
@@ -46,7 +46,7 @@ def average(rows, g): v = list(by_hour(rows, g).values()); return sum(v)/len(v) 
 # ---- graphs ----
 INK, SOFT, GRID, BLUE = "#191919", "#5c5c5c", "#e4e4e4", "#257de0"
 LINES = [("All fast, 0-5 km", "#257de0"), ("Continente Matosinhos, next to NorteShopping: fast", "#f47230"), ("MAR Shopping: Tesla", "#00b894")]
-SHORT = {"Continente Matosinhos, next to NorteShopping: fast": "Continente Matosinhos: fast", "Around MAR Shopping (1.2 km): fast": "Around MAR Shopping: fast", "Around NorteShopping (1.2 km): other fast": "Around NorteShopping: fast", "MAR Shopping: other fast (Galp)": "MAR Shopping: Galp fast", "Parque Nascente, Rio Tinto: Tesla": "Parque Nascente: Tesla", "All fast, 0-5 km": "All fast within 5 km of Espinho"}
+SHORT = {"Beach, Rua 2 (1 km): fast": "Beach, Rua 2 (1 km): fast", "Continente Matosinhos, next to NorteShopping: fast": "Continente Matosinhos: fast", "Around MAR Shopping (1.2 km): fast": "Around MAR Shopping: fast", "Around NorteShopping (1.2 km): other fast": "Around NorteShopping: fast", "MAR Shopping: other fast (Galp)": "MAR Shopping: Galp fast", "Parque Nascente, Rio Tinto: Tesla": "Parque Nascente: Tesla", "All fast, 0-5 km": "All fast within 5 km of Espinho"}
 name = lambda g: SHORT.get(g, g)
 def text(x, y, s, size=14, fill=INK, anchor="start", weight=400): return f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" fill="{fill}" text-anchor="{anchor}" font-weight="{weight}">{html.escape(s)}</text>'
 def save(file, w, h, title, sub, body):

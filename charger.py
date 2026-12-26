@@ -25,7 +25,11 @@ def focus(p):
     if norte <= .35: return "NorteShopping: fast" if fast else "NorteShopping: 22 kW and slower"
     if norte <= 1.2 and fast: return "Around NorteShopping (1.2 km): other fast"
     if p[4] == "Espinho": return "Espinho: fast" if fast else "Espinho: 22 kW and slower"
-FOCUS = ["MAR Shopping: Tesla", "MAR Shopping: other fast (Galp)", "MAR Shopping: 22 kW and slower (Galp)", "Around MAR Shopping (1.2 km): fast", "Parque Nascente, Rio Tinto: Tesla", "NorteShopping: fast", "NorteShopping: 22 kW and slower", "Continente Matosinhos, next to NorteShopping: fast", "Around NorteShopping (1.2 km): other fast", "Espinho: fast", "Espinho: 22 kW and slower"]
+FOCUS = ["MAR Shopping: Tesla", "MAR Shopping: other fast (Galp)", "MAR Shopping: 22 kW and slower (Galp)", "Around MAR Shopping (1.2 km): fast", "Parque Nascente, Rio Tinto: Tesla", "NorteShopping: fast", "NorteShopping: 22 kW and slower", "Continente Matosinhos, next to NorteShopping: fast", "Around NorteShopping (1.2 km): other fast", "Espinho: fast", "Espinho: 22 kW and slower", "Beach, Rua 2 (1 km): fast", "Beach, Rua 2 (1 km): 22 kW and slower"]
+def focus_groups(p):
+    """All sites of FOCUS a point belongs to. The beach group overlaps with the Espinho groups."""
+    beach = near(p, 41.0044, -8.6456) <= 1 and ("Beach, Rua 2 (1 km): 22 kW and slower" if p[9] else "Beach, Rua 2 (1 km): fast")
+    return [g for g in (focus(p), beach) if g]
 # ---------------------------------
 STATUS_URL = os.environ.get("STATUS_URL", "https://pgm.mobie.pt/integration/nap/evActualStatus")
 INFRA_URL = os.environ.get("INFRA_URL", "https://pgm.mobie.pt/integration/nap/evChargingInfra")
@@ -118,7 +122,7 @@ def report(db):
     times = db.execute("SELECT COUNT(DISTINCT t),COUNT(DISTINCT day),MIN(day),MAX(day),COUNT(DISTINCT hour) FROM reading").fetchone()
     if not times[0]: return
     S, Rg, Tw, Hr, full, Fo, snap = {}, {}, {}, {}, {}, {}, {}
-    grp = {i: focus(p) for i, p in pts.items()}
+    grp = {i: focus_groups(p) for i, p in pts.items()}
     def add(d, k, h, b, n=1):
         x = d.setdefault(k, {}).setdefault(h, [0, 0]); x[0] += b; x[1] += n
     ring = lambda d: next((n for a, b, n in RINGS if a <= d < b or d == b == RADIUS_KM), None)
@@ -128,8 +132,8 @@ def report(db):
         b = int(st in BUSY); kind = "AC" if p[9] else "Fast"
         add(S, (p[1], kind), h, b)
         q = full.setdefault((p[1], kind), {}).setdefault(t, [0, 0]); q[0] += b; q[1] += 1
-        if grp[pid]:
-            add(Fo, grp[pid], h, b); z = snap.setdefault(grp[pid], {}).setdefault(t, [0, 0]); z[0] += b; z[1] += 1
+        for g in grp[pid]:
+            add(Fo, g, h, b); z = snap.setdefault(g, {}).setdefault(t, [0, 0]); z[0] += b; z[1] += 1
         if ring(p[7]): add(Rg, (ring(p[7]), kind), h, b)
         add(Tw, (p[4], kind), h, b)
         if p[7] <= 5: add(Hr, kind, h, b)
@@ -150,7 +154,7 @@ def report(db):
     ringrows = [[n]+[pc(balanced(Rg.get((n, k), {}))) for k in ("AC", "Fast")]+[sum(c for kk, c in cnt.items() if kk[1] == "AC" and ring(info[kk][7]) == n)] for _, _, n in RINGS]
     hours = [[f"{h:02d}:00"]+[pc(Hr[k][h][0]/Hr[k][h][1]) if h in Hr.get(k, {}) else "-" for k in ("AC", "Fast")] for h in range(24)]
     def frow(g):
-        z = snap.get(g, {}); u = balanced(Fo.get(g, {})); n = sum(v == g for v in grp.values())
+        z = snap.get(g, {}); u = balanced(Fo.get(g, {})); n = sum(g in v for v in grp.values())
         if not z: return [g, n, "-", "-", "-", "-"]
         best = max(z.values(), key=lambda v: v[0]/v[1]); last = z[max(z)]
         est = "-" if "slower" in g else f"{u*1440/FAST_MINUTES:.1f}"

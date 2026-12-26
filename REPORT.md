@@ -1,6 +1,6 @@
 # Public EV charger use around Espinho, Portugal
 
-5 readings on 2 days, 2026-12-25 to 2026-12-26, covering 3 of 24 hours. Updated 26 Dec 2026, 00:49 (Lisbon).
+5 readings on 2 days, 2026-12-25 to 2026-12-26, covering 3 of 24 hours. Updated 26 Dec 2026, 00:50 (Lisbon).
 
 > Too early to draw conclusions: wait for at least 14 days with all 24 hours covered.
 
@@ -23,6 +23,10 @@ In use means charging or occupied. Broken and unknown points are left out. Each 
 | MAR Shopping: 22 kW and slower (Galp) | 54 | 0.0% | - | 0 of 54 | 0 of 54 |
 | Around MAR Shopping (1.2 km): fast | 28 | 0.5% | 0.2 | 1 of 23 | 0 of 24 |
 | Parque Nascente, Rio Tinto: Tesla | 15 | 30.4% | 12.9 | 8 of 15 | 8 of 15 |
+| NorteShopping: fast | 6 | 20.0% | 8.5 | 1 of 5 | 1 of 5 |
+| NorteShopping: 22 kW and slower | 28 | 4.1% | - | 2 of 27 | 0 of 27 |
+| Continente Matosinhos, next to NorteShopping: fast | 34 | 13.5% | 5.7 | 7 of 32 | 2 of 32 |
+| Around NorteShopping (1.2 km): other fast | 21 | 0.9% | 0.4 | 1 of 12 | 0 of 13 |
 | Espinho: fast | 12 | 0.0% | 0.0 | 0 of 10 | 0 of 10 |
 | Espinho: 22 kW and slower | 15 | 7.1% | - | 1 of 14 | 1 of 14 |
 
@@ -30,32 +34,32 @@ Estimated charges = share of time in use, divided by 34 minutes per charge. Powe
 
 ## Focus sites by hour, fast chargers
 
-| Hour | MAR Shopping: Tesla | MAR Shopping: other fast (Galp) | Around MAR Shopping (1.2 km): fast | Parque Nascente, Rio Tinto: Tesla | Espinho: fast |
-| --- | --- | --- | --- | --- | --- |
-| 00:00 | 65.0% | 0.0% | 0.0% | 53.3% | 0.0% |
-| 01:00 | - | - | - | - | - |
-| 02:00 | - | - | - | - | - |
-| 03:00 | - | - | - | - | - |
-| 04:00 | - | - | - | - | - |
-| 05:00 | - | - | - | - | - |
-| 06:00 | - | - | - | - | - |
-| 07:00 | - | - | - | - | - |
-| 08:00 | - | - | - | - | - |
-| 09:00 | - | - | - | - | - |
-| 10:00 | - | - | - | - | - |
-| 11:00 | - | - | - | - | - |
-| 12:00 | - | - | - | - | - |
-| 13:00 | - | - | - | - | - |
-| 14:00 | - | - | - | - | - |
-| 15:00 | - | - | - | - | - |
-| 16:00 | - | - | - | - | - |
-| 17:00 | - | - | - | - | - |
-| 18:00 | - | - | - | - | - |
-| 19:00 | - | - | - | - | - |
-| 20:00 | 10.0% | 0.0% | 0.0% | 13.3% | 0.0% |
-| 21:00 | 11.7% | 0.0% | 1.4% | 24.4% | 0.0% |
-| 22:00 | - | - | - | - | - |
-| 23:00 | - | - | - | - | - |
+| Hour | MAR Shopping: Tesla | MAR Shopping: other fast (Galp) | Around MAR Shopping (1.2 km): fast | Parque Nascente, Rio Tinto: Tesla | NorteShopping: fast | Continente Matosinhos, next to NorteShopping: fast | Around NorteShopping (1.2 km): other fast | Espinho: fast |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 00:00 | 65.0% | 0.0% | 0.0% | 53.3% | 20.0% | 6.2% | 0.0% | 0.0% |
+| 01:00 | - | - | - | - | - | - | - | - |
+| 02:00 | - | - | - | - | - | - | - | - |
+| 03:00 | - | - | - | - | - | - | - | - |
+| 04:00 | - | - | - | - | - | - | - | - |
+| 05:00 | - | - | - | - | - | - | - | - |
+| 06:00 | - | - | - | - | - | - | - | - |
+| 07:00 | - | - | - | - | - | - | - | - |
+| 08:00 | - | - | - | - | - | - | - | - |
+| 09:00 | - | - | - | - | - | - | - | - |
+| 10:00 | - | - | - | - | - | - | - | - |
+| 11:00 | - | - | - | - | - | - | - | - |
+| 12:00 | - | - | - | - | - | - | - | - |
+| 13:00 | - | - | - | - | - | - | - | - |
+| 14:00 | - | - | - | - | - | - | - | - |
+| 15:00 | - | - | - | - | - | - | - | - |
+| 16:00 | - | - | - | - | - | - | - | - |
+| 17:00 | - | - | - | - | - | - | - | - |
+| 18:00 | - | - | - | - | - | - | - | - |
+| 19:00 | - | - | - | - | - | - | - | - |
+| 20:00 | 10.0% | 0.0% | 0.0% | 13.3% | 20.0% | 18.8% | 0.0% | 0.0% |
+| 21:00 | 11.7% | 0.0% | 1.4% | 24.4% | 20.0% | 15.6% | 2.6% | 0.0% |
+| 22:00 | - | - | - | - | - | - | - | - |
+| 23:00 | - | - | - | - | - | - | - | - |
 
 ## AC chargers by town, busiest first
 

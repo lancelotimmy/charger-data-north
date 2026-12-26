@@ -20,8 +20,12 @@ def focus(p):
     if mar <= .3: return "MAR Shopping: Tesla" if tesla else "MAR Shopping: other fast (Galp)" if fast else "MAR Shopping: 22 kW and slower (Galp)"
     if tesla and near(p, 41.175446, -8.565721) <= .3: return "Parque Nascente, Rio Tinto: Tesla"
     if mar <= 1.2 and fast: return "Around MAR Shopping (1.2 km): fast"
+    norte = near(p, 41.1803, -8.6547)
+    if p[1].startswith("CNT-0001P") and norte <= .6 and fast: return "Continente Matosinhos, next to NorteShopping: fast"
+    if norte <= .35: return "NorteShopping: fast" if fast else "NorteShopping: 22 kW and slower"
+    if norte <= 1.2 and fast: return "Around NorteShopping (1.2 km): other fast"
     if p[4] == "Espinho": return "Espinho: fast" if fast else "Espinho: 22 kW and slower"
-FOCUS = ["MAR Shopping: Tesla", "MAR Shopping: other fast (Galp)", "MAR Shopping: 22 kW and slower (Galp)", "Around MAR Shopping (1.2 km): fast", "Parque Nascente, Rio Tinto: Tesla", "Espinho: fast", "Espinho: 22 kW and slower"]
+FOCUS = ["MAR Shopping: Tesla", "MAR Shopping: other fast (Galp)", "MAR Shopping: 22 kW and slower (Galp)", "Around MAR Shopping (1.2 km): fast", "Parque Nascente, Rio Tinto: Tesla", "NorteShopping: fast", "NorteShopping: 22 kW and slower", "Continente Matosinhos, next to NorteShopping: fast", "Around NorteShopping (1.2 km): other fast", "Espinho: fast", "Espinho: 22 kW and slower"]
 # ---------------------------------
 STATUS_URL = os.environ.get("STATUS_URL", "https://pgm.mobie.pt/integration/nap/evActualStatus")
 INFRA_URL = os.environ.get("INFRA_URL", "https://pgm.mobie.pt/integration/nap/evChargingInfra")

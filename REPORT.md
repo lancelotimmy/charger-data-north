@@ -1,6 +1,6 @@
 # Public EV charger use around Espinho, Portugal
 
-124 readings on 4 days, 2026-12-25 to 2026-12-28, covering 24 of 24 hours. Updated 28 Dec 2026, 07:29 (Lisbon).
+130 readings on 4 days, 2026-12-25 to 2026-12-28, covering 24 of 24 hours. Updated 28 Dec 2026, 10:27 (Lisbon).
 
 > Too early to draw conclusions: wait for at least 14 days with all 24 hours covered.
 
@@ -18,27 +18,27 @@ The graphs use every reading so far, from the [hourly table](data/summary/hourly
 
 | Area | AC in use | Fast in use | AC charge points |
 | --- | --- | --- | --- |
-| 0-5 km | 10.7% | 13.3% | 36 |
-| 5-15 km | 16.0% | 13.7% | 307 |
-| 15-30 km | 14.4% | 16.4% | 899 |
+| 0-5 km | 10.9% | 13.4% | 36 |
+| 5-15 km | 16.3% | 13.8% | 307 |
+| 15-30 km | 14.7% | 16.5% | 899 |
 
 ## Focus sites
 
 | Site | Charge points | Average in use | Estimated charges per point per day | Busiest reading | Latest reading |
 | --- | --- | --- | --- | --- | --- |
-| MAR Shopping: Tesla | 20 | 57.0% | 24.1 | 19 of 20 | 8 of 19 |
-| MAR Shopping: other fast (Galp) | 4 | 43.0% | 18.2 | 4 of 4 | 0 of 4 |
-| MAR Shopping: 22 kW and slower (Galp) | 54 | 29.6% | - | 45 of 54 | 0 of 54 |
-| Around MAR Shopping (1.2 km): fast | 28 | 13.5% | 5.7 | 11 of 22 | 0 of 23 |
-| Parque Nascente, Rio Tinto: Tesla | 15 | 51.5% | 21.8 | 11 of 11 | 6 of 14 |
-| NorteShopping: fast | 6 | 40.1% | 17.0 | 4 of 4 | 1 of 5 |
-| NorteShopping: 22 kW and slower | 28 | 19.5% | - | 14 of 26 | 2 of 26 |
-| Continente Matosinhos, next to NorteShopping: fast | 34 | 37.8% | 16.0 | 29 of 30 | 1 of 32 |
-| Around NorteShopping (1.2 km): other fast | 21 | 10.7% | 4.6 | 5 of 10 | 0 of 13 |
-| Espinho: fast | 12 | 14.2% | 6.0 | 4 of 10 | 2 of 10 |
-| Espinho: 22 kW and slower | 15 | 11.4% | - | 6 of 14 | 0 of 14 |
-| Beach, Rua 2 (1 km): fast | 8 | 19.8% | 8.4 | 3 of 6 | 2 of 6 |
-| Beach, Rua 2 (1 km): 22 kW and slower | 9 | 14.0% | - | 5 of 8 | 0 of 8 |
+| MAR Shopping: Tesla | 20 | 56.6% | 24.0 | 19 of 20 | 11 of 20 |
+| MAR Shopping: other fast (Galp) | 4 | 43.6% | 18.5 | 4 of 4 | 2 of 4 |
+| MAR Shopping: 22 kW and slower (Galp) | 54 | 29.7% | - | 45 of 54 | 14 of 54 |
+| Around MAR Shopping (1.2 km): fast | 28 | 13.2% | 5.6 | 11 of 22 | 2 of 23 |
+| Parque Nascente, Rio Tinto: Tesla | 15 | 52.2% | 22.1 | 11 of 11 | 8 of 11 |
+| NorteShopping: fast | 6 | 40.6% | 17.2 | 4 of 4 | 3 of 5 |
+| NorteShopping: 22 kW and slower | 28 | 20.4% | - | 16 of 25 | 16 of 25 |
+| Continente Matosinhos, next to NorteShopping: fast | 34 | 37.8% | 16.0 | 29 of 30 | 13 of 31 |
+| Around NorteShopping (1.2 km): other fast | 21 | 10.9% | 4.6 | 5 of 10 | 1 of 12 |
+| Espinho: fast | 12 | 14.6% | 6.2 | 4 of 10 | 2 of 10 |
+| Espinho: 22 kW and slower | 15 | 11.5% | - | 6 of 14 | 2 of 14 |
+| Beach, Rua 2 (1 km): fast | 8 | 20.2% | 8.6 | 3 of 6 | 1 of 6 |
+| Beach, Rua 2 (1 km): 22 kW and slower | 9 | 14.1% | - | 5 of 8 | 1 of 8 |
 
 Estimated charges = share of time in use, divided by 34 minutes per charge. Powerful chargers are quicker, so their real number is likely higher.
 
@@ -53,10 +53,10 @@ Estimated charges = share of time in use, divided by 34 minutes per charge. Powe
 | 04:00 | 27.1% | 0.0% | 2.8% | 17.4% | 13.3% | 2.6% | 2.8% | 6.7% | 11.1% |
 | 05:00 | 27.4% | 0.0% | 4.3% | 23.7% | 10.0% | 3.9% | 3.1% | 8.8% | 14.6% |
 | 06:00 | 31.4% | 0.0% | 4.3% | 26.7% | 6.7% | 6.8% | 5.6% | 5.0% | 8.3% |
-| 07:00 | 49.6% | 0.0% | 5.1% | 58.1% | 16.7% | 6.2% | 0.0% | 5.0% | 8.3% |
-| 08:00 | 65.0% | 0.0% | 10.6% | 70.0% | 20.0% | 14.1% | 0.0% | 2.5% | 4.2% |
-| 09:00 | 77.5% | 6.2% | 13.2% | 66.0% | 30.0% | 21.1% | 2.1% | 22.5% | 33.3% |
-| 10:00 | 69.0% | 70.0% | 21.4% | 49.2% | 36.0% | 34.4% | 10.2% | 14.0% | 23.3% |
+| 07:00 | 48.6% | 3.6% | 4.3% | 58.8% | 17.1% | 6.3% | 0.0% | 7.1% | 11.9% |
+| 08:00 | 62.2% | 8.3% | 7.9% | 72.2% | 23.3% | 13.5% | 1.4% | 5.0% | 8.3% |
+| 09:00 | 75.8% | 12.5% | 12.5% | 76.4% | 33.3% | 20.0% | 5.6% | 25.0% | 36.1% |
+| 10:00 | 66.7% | 66.7% | 19.3% | 52.8% | 40.0% | 35.6% | 9.9% | 15.0% | 22.2% |
 | 11:00 | 71.0% | 95.0% | 16.5% | 59.0% | 44.0% | 71.3% | 17.5% | 24.5% | 31.0% |
 | 12:00 | 76.9% | 81.2% | 26.4% | 68.0% | 66.7% | 72.0% | 22.7% | 27.5% | 37.5% |
 | 13:00 | 64.6% | 81.2% | 20.9% | 60.0% | 58.8% | 65.9% | 15.9% | 17.5% | 20.8% |
@@ -75,21 +75,21 @@ Estimated charges = share of time in use, divided by 34 minutes per charge. Powe
 
 | Town | AC charge points | In use |
 | --- | --- | --- |
-| Leça da Palmeira | 4 | 69.2% |
-|  | 10 | 23.4% |
-| Gondomar | 46 | 21.0% |
-| Matosinhos | 172 | 20.9% |
-| Maia | 68 | 18.8% |
-| Vila Nova de Gaia | 202 | 17.7% |
-| Porto | 322 | 13.5% |
-| Valongo | 39 | 13.0% |
+| Leça da Palmeira | 4 | 67.7% |
+|  | 10 | 24.9% |
+| Matosinhos | 172 | 21.2% |
+| Gondomar | 46 | 21.2% |
+| Maia | 68 | 19.1% |
+| Vila Nova de Gaia | 202 | 18.0% |
+| Porto | 322 | 13.9% |
+| Valongo | 39 | 13.1% |
 | Estarreja | 11 | 12.7% |
-| Espinho | 15 | 11.4% |
+| Espinho | 15 | 11.5% |
 | Ovar | 71 | 10.1% |
-| Paredes | 20 | 9.2% |
-| São João da Madeira | 72 | 7.7% |
-| Santa Maria da Feira | 115 | 6.7% |
-| Vale de Cambra | 21 | 3.7% |
+| Paredes | 20 | 9.4% |
+| São João da Madeira | 72 | 7.8% |
+| Santa Maria da Feira | 115 | 6.8% |
+| Vale de Cambra | 21 | 3.8% |
 | Oliveira de Azeméis | 22 | 3.3% |
 
 ## By hour, within 5 km
@@ -103,10 +103,10 @@ Estimated charges = share of time in use, divided by 34 minutes per charge. Powe
 | 04:00 | 3.7% | 2.9% |
 | 05:00 | 2.4% | 3.0% |
 | 06:00 | 3.2% | 3.7% |
-| 07:00 | 2.1% | 2.8% |
-| 08:00 | 6.3% | 6.8% |
-| 09:00 | 7.9% | 15.5% |
-| 10:00 | 14.6% | 21.9% |
+| 07:00 | 1.8% | 3.1% |
+| 08:00 | 7.9% | 7.0% |
+| 09:00 | 12.0% | 16.3% |
+| 10:00 | 15.8% | 21.3% |
 | 11:00 | 25.8% | 27.0% |
 | 12:00 | 19.5% | 25.5% |
 | 13:00 | 25.8% | 23.5% |
@@ -125,90 +125,92 @@ Estimated charges = share of time in use, divided by 34 minutes per charge. Powe
 
 | km | Operator | Address | Type | kW | Points | In use | Full |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0.4 | Atlante Infra Portugal, S.A | edificio PraiaGolfe, R. 6, Espinho | Fast | 120 | 2 | 1.0% | 0.0% |
-| 0.4 | Atlante | edificio PraiaGolfe, R. 6, Espinho | AC | 22 | 2 | 12.0% | 0.0% |
-| 0.4 | Powerdot, S.A | Rua 11, Espinho | AC | 22 | 2 | 21.2% | 5.7% |
-| 0.4 | REPSOL Portuguesa Lda | Avenida 24, nº 316, Espinho | Fast | 30 | 2 | 45.0% | 35.5% |
-| 0.4 | REPSOL Portuguesa Lda | Avenida 24, nº 316, Espinho | AC | 22 | 1 | 27.1% | 26.6% |
-| 0.6 | Atlante | R. 20 1286,, Espinho | AC | 22 | 1 | 2.5% | 2.4% |
-| 0.6 | Atlante | R. 20 1286,, Espinho | Fast | 50 | 2 | 13.6% | 0.0% |
-| 0.9 | EDP Comercial | R. 20 20, Espinho | Fast | 120 | 2 | 9.0% | 0.0% |
-| 0.9 | EDP Comercial | R. 20 20, Espinho | AC | 22 | 1 | 6.9% | 6.5% |
-| 0.9 | EDP Comercial | Rua de Santa Cruz 1, Espinho | AC | 22 | 2 | 7.9% | 4.8% |
-| 1.0 | Modelo Continente Hipermercados, S.A. | R. dos Limites, São Félix da Marinha | AC | 22 | 2 | 41.4% | 25.8% |
-| 1.0 | Modelo Continente Hipermercados, S.A. | R. dos Limites, São Félix da Marinha | Fast | 120 | 3 | 26.8% | 14.5% |
-| 1.2 | Galp Power OPC | RUA PRINCIPAL, Vila Nova de Gaia | AC | 22 | 2 | 20.5% | 12.1% |
-| 1.6 | Iberdrola Clientes Portugal, Unipessoal, Lda | Rua 19, 1978, Espinho | AC | 22 | 2 | 16.8% | 8.9% |
+| 0.4 | Atlante Infra Portugal, S.A | edificio PraiaGolfe, R. 6, Espinho | Fast | 120 | 2 | 0.9% | 0.0% |
+| 0.4 | Atlante | edificio PraiaGolfe, R. 6, Espinho | AC | 22 | 2 | 11.0% | 0.0% |
+| 0.4 | Powerdot, S.A | Rua 11, Espinho | AC | 22 | 2 | 21.2% | 5.4% |
+| 0.4 | REPSOL Portuguesa Lda | Avenida 24, nº 316, Espinho | Fast | 30 | 2 | 45.4% | 36.2% |
+| 0.4 | REPSOL Portuguesa Lda | Avenida 24, nº 316, Espinho | AC | 22 | 1 | 30.0% | 29.2% |
+| 0.6 | Atlante | R. 20 1286,, Espinho | AC | 22 | 1 | 2.5% | 2.3% |
+| 0.6 | Atlante | R. 20 1286,, Espinho | Fast | 50 | 2 | 14.4% | 0.0% |
+| 0.9 | EDP Comercial | R. 20 20, Espinho | Fast | 120 | 2 | 9.5% | 0.0% |
+| 0.9 | EDP Comercial | R. 20 20, Espinho | AC | 22 | 1 | 6.9% | 6.2% |
+| 0.9 | EDP Comercial | Rua de Santa Cruz 1, Espinho | AC | 22 | 2 | 7.9% | 4.6% |
+| 1.0 | Modelo Continente Hipermercados, S.A. | R. dos Limites, São Félix da Marinha | AC | 22 | 2 | 41.6% | 26.9% |
+| 1.0 | Modelo Continente Hipermercados, S.A. | R. dos Limites, São Félix da Marinha | Fast | 120 | 3 | 25.4% | 14.6% |
+| 1.2 | Galp Power OPC | RUA PRINCIPAL, Vila Nova de Gaia | AC | 22 | 2 | 22.8% | 13.1% |
+| 1.6 | Iberdrola Clientes Portugal, Unipessoal, Lda | Rua 19, 1978, Espinho | AC | 22 | 2 | 17.4% | 8.5% |
 | 1.8 | Galp Power OPC | Lugar de Sales, 4500-474 Espinho, Espinho | AC | 22 | 2 | 3.1% | 0.0% |
 | 2.0 | REPSOL Portuguesa Lda | Saída Sul De Espinho E.N. 109, Km 19,5, Espinho | AC | 43 | 1 | 0.0% | 0.0% |
 | 2.0 | REPSOL Portuguesa Lda | Saída Sul De Espinho E.N. 109, Km 19,5, Espinho | Fast | 50 | 2 | 2.6% | 0.0% |
-| 2.2 | Atlante | Estr. Brito,, Vila Nova de Gaia | AC | 22 | 1 | 2.7% | 2.4% |
-| 2.2 | Atlante | Estr. Brito,, Vila Nova de Gaia | Fast | 50 | 2 | 11.8% | 0.0% |
-| 2.3 | Iberdrola / BP Pulse | Av. da Liberdade, 213, Vila Nova de Gaia | Fast | 50 | 2 | 12.1% | 1.6% |
-| 2.4 | Powerdot, S.A | Av. Liberdade 212, Vila Nova de Gaia | Fast | 200 | 4 | 20.7% | 0.0% |
-| 2.4 | Powerdot, S.A | Av. Liberdade 212, Vila Nova de Gaia | AC | 22 | 1 | 5.8% | 4.8% |
-| 2.6 | Galp Power OPC | Rua dos Loureiros, 35 - Lugar de Brito, Vila Nova de Gaia | AC | 22 | 1 | 12.2% | 11.3% |
-| 2.6 | Galp Power OPC | Rua dos Loureiros, 35 - Lugar de Brito, Vila Nova de Gaia | Fast | 50 | 2 | 21.0% | 24.2% |
-| 2.7 | Galp Power OPC | RUA DOS MOURÕES, Vila Nova de Gaia | AC | 3.7 | 4 | 2.8% | 0.0% |
-| 4.0 | Powerdot, S.A | Rua da R. Corga, Vila Nova de Gaia | Fast | 100 | 2 | 26.4% | 9.7% |
-| 4.0 | Powerdot, S.A | Rua da R. Corga, Vila Nova de Gaia | AC | 22 | 1 | 7.1% | 5.6% |
+| 2.2 | Atlante | Estr. Brito,, Vila Nova de Gaia | AC | 22 | 1 | 2.7% | 2.3% |
+| 2.2 | Atlante | Estr. Brito,, Vila Nova de Gaia | Fast | 50 | 2 | 12.7% | 0.0% |
+| 2.3 | Iberdrola / BP Pulse | Av. da Liberdade, 213, Vila Nova de Gaia | Fast | 50 | 2 | 12.3% | 1.5% |
+| 2.4 | Powerdot, S.A | Av. Liberdade 212, Vila Nova de Gaia | Fast | 200 | 4 | 21.0% | 0.0% |
+| 2.4 | Powerdot, S.A | Av. Liberdade 212, Vila Nova de Gaia | AC | 22 | 1 | 5.8% | 4.6% |
+| 2.6 | Galp Power OPC | Rua dos Loureiros, 35 - Lugar de Brito, Vila Nova de Gaia | AC | 22 | 1 | 12.2% | 10.8% |
+| 2.6 | Galp Power OPC | Rua dos Loureiros, 35 - Lugar de Brito, Vila Nova de Gaia | Fast | 50 | 2 | 20.5% | 23.1% |
+| 2.7 | Galp Power OPC | RUA DOS MOURÕES, Vila Nova de Gaia | AC | 3.7 | 4 | 3.4% | 0.0% |
+| 3.9 | Powerdot, S.A | Rua da R. Corga, Vila Nova de Gaia | Fast | 100 | 2 | 25.0% | 0.0% |
+| 3.9 | Powerdot, S.A | Rua da R. Corga, Vila Nova de Gaia | AC | 22 | 1 | 0.0% | 0.0% |
+| 4.0 | Powerdot, S.A | Rua da R. Corga, Vila Nova de Gaia | Fast | 100 | 2 | 27.4% | 10.0% |
+| 4.0 | Powerdot, S.A | Rua da R. Corga, Vila Nova de Gaia | AC | 22 | 1 | 7.1% | 5.4% |
 | 4.4 | Galp Power OPC | Rua Nova do Hospital, São Paio de Oleiros, Santa Maria da Feira | AC | 22 | 2 | 0.0% | 0.0% |
 | 4.6 | Galp Power OPC | Tv. Portela 10-86, Santa Maria da Feira | AC | 22 | 2 | 3.9% | 0.0% |
-| 4.6 | REPSOL Portuguesa Lda | R. Corvo 719, 4410-439 Arcozelo, Vila Nova de Gaia | Fast | 60 | 2 | 20.2% | 13.7% |
-| 4.6 | REPSOL Portuguesa Lda | R. Corvo 719, 4410-439 Arcozelo, Vila Nova de Gaia | AC | 43 | 1 | 7.9% | 8.1% |
-| 4.8 | Galp Power OPC | R. de Gondesende 1565, 3885-469 Esmoriz, Ovar | Fast | 350 | 4 | 6.5% | 0.0% |
-| 4.8 | Galp Power OPC | R. de Gondesende 1565, 3885-469 Esmoriz, Ovar | Fast | 350 | 4 | 4.9% | 0.0% |
-| 4.8 | Galp Power OPC | R. de Gondesende 1565, 3885-469 Esmoriz, Ovar | Fast | 350 | 4 | 4.2% | 0.0% |
-| 4.9 | Atlante | R. Valado, Santa Maria da Feira | AC | 22 | 1 | 4.2% | 3.2% |
-| 4.9 | Atlante | R. Valado, Santa Maria da Feira | Fast | 50 | 2 | 5.5% | 0.0% |
-| 5.2 | Modelo Continente Hipermercados, S.A. | R. da Estação 45, Esmoriz | AC | 7 | 2 | 73.5% | 51.6% |
-| 5.2 | Modelo Continente Hipermercados, S.A. | R. da Estação 45, Esmoriz | Fast | 50 | 2 | 21.2% | 8.1% |
-| 5.2 | Modelo Continente Hipermercados, S.A. | R. da Estação 45, Esmoriz | Fast | 120 | 2 | 24.2% | 7.3% |
+| 4.6 | REPSOL Portuguesa Lda | R. Corvo 719, 4410-439 Arcozelo, Vila Nova de Gaia | Fast | 60 | 2 | 19.3% | 13.1% |
+| 4.6 | REPSOL Portuguesa Lda | R. Corvo 719, 4410-439 Arcozelo, Vila Nova de Gaia | AC | 43 | 1 | 7.9% | 7.7% |
+| 4.8 | Galp Power OPC | R. de Gondesende 1565, 3885-469 Esmoriz, Ovar | Fast | 350 | 4 | 6.4% | 0.0% |
+| 4.8 | Galp Power OPC | R. de Gondesende 1565, 3885-469 Esmoriz, Ovar | Fast | 350 | 4 | 4.5% | 0.0% |
+| 4.8 | Galp Power OPC | R. de Gondesende 1565, 3885-469 Esmoriz, Ovar | Fast | 350 | 4 | 4.0% | 0.0% |
+| 4.9 | Atlante | R. Valado, Santa Maria da Feira | AC | 22 | 1 | 4.2% | 3.1% |
+| 4.9 | Atlante | R. Valado, Santa Maria da Feira | Fast | 50 | 2 | 6.0% | 0.0% |
+| 5.2 | Modelo Continente Hipermercados, S.A. | R. da Estação 45, Esmoriz | AC | 7 | 2 | 71.6% | 49.2% |
+| 5.2 | Modelo Continente Hipermercados, S.A. | R. da Estação 45, Esmoriz | Fast | 50 | 2 | 20.5% | 7.7% |
+| 5.2 | Modelo Continente Hipermercados, S.A. | R. da Estação 45, Esmoriz | Fast | 120 | 2 | 22.9% | 6.9% |
 | 5.2 | REPSOL Portuguesa Lda | Avenida 29 de Março 3885-519 - Esmoriz, Ovar | Fast | 120 | 2 | 50.0% | 0.0% |
 | 5.5 | Galp Power OPC | Rua da Mó, Paços de Brandão, Santa Maria da Feira | AC | 22 | 2 | 10.9% | 0.0% |
-| 5.7 | Galp Power OPC | Av. das Relvas 634, 3885-580 Esmoriz, Ovar | AC | 22 | 2 | 27.6% | 22.6% |
-| 5.7 | Galp Power OPC | Rua Nossa Senhora da Boa Viagem - Esmoriz, Ovar | AC | 22 | 2 | 20.1% | 7.8% |
-| 5.8 | Galp Power OPC | Av. da Barrinha 340-440, Esmoriz, Ovar | AC | 22 | 2 | 23.8% | 11.5% |
-| 5.8 | Powerdot, S.A | R. Heróis da Pátria 956, Vila Nova de Gaia | Fast | 49 | 2 | 6.2% | 1.7% |
-| 5.8 | Powerdot, S.A | R. Heróis da Pátria 956, Vila Nova de Gaia | AC | 22 | 1 | 5.1% | 4.2% |
+| 5.7 | Galp Power OPC | Av. das Relvas 634, 3885-580 Esmoriz, Ovar | AC | 22 | 2 | 27.6% | 21.5% |
+| 5.7 | Galp Power OPC | Rua Nossa Senhora da Boa Viagem - Esmoriz, Ovar | AC | 22 | 2 | 20.8% | 7.4% |
+| 5.8 | Galp Power OPC | Av. da Barrinha 340-440, Esmoriz, Ovar | AC | 22 | 2 | 23.7% | 10.9% |
+| 5.8 | Powerdot, S.A | R. Heróis da Pátria 956, Vila Nova de Gaia | Fast | 49 | 2 | 5.8% | 1.6% |
+| 5.8 | Powerdot, S.A | R. Heróis da Pátria 956, Vila Nova de Gaia | AC | 22 | 1 | 5.1% | 4.1% |
 | 5.8 | Powerdot, S.A | Rua 25 de Abril 483, Vila Nova de Gaia | AC | 7.4 | 2 | 0.0% | 0.0% |
-| 5.9 | Iberdrola / BP Pulse | Av. 29 de Marco 654 Esmoriz, Ovar | Fast | 150 | 3 | 4.7% | 0.8% |
-| 5.9 | Galp Power OPC | R. Gesto S/N, 4535-201 Mozelos, Santa Maria da Feira | Fast | 50 | 2 | 25.7% | 29.0% |
-| 6.0 | Modelo Continente Hipermercados, S.A. | R. do Murado 292, Mozelos | AC | 22 | 2 | 22.6% | 8.1% |
-| 6.0 | Modelo Continente Hipermercados, S.A. | R. do Murado 292, Mozelos | Fast | 120 | 2 | 9.2% | 2.4% |
-| 6.1 | Atlante | Av. Igreja 79, Vila Nova de Gaia | AC | 22 | 1 | 19.7% | 20.5% |
+| 5.9 | Iberdrola / BP Pulse | Av. 29 de Marco 654 Esmoriz, Ovar | Fast | 150 | 3 | 4.5% | 0.8% |
+| 5.9 | Galp Power OPC | R. Gesto S/N, 4535-201 Mozelos, Santa Maria da Feira | Fast | 50 | 2 | 24.9% | 27.7% |
+| 6.0 | Modelo Continente Hipermercados, S.A. | R. do Murado 292, Mozelos | AC | 22 | 2 | 23.8% | 8.5% |
+| 6.0 | Modelo Continente Hipermercados, S.A. | R. do Murado 292, Mozelos | Fast | 120 | 2 | 10.2% | 3.1% |
+| 6.1 | Atlante | Av. Igreja 79, Vila Nova de Gaia | AC | 22 | 1 | 19.7% | 19.7% |
 | 6.1 | Atlante | Av. Igreja 79, Vila Nova de Gaia | Fast | 50 | 2 | 0.0% | 0.0% |
-| 6.2 | Atlante | Rua Alexandre Castro Soares E.N. 109, Ovar | Fast | 60 | 2 | 15.5% | 17.7% |
+| 6.2 | Atlante | Rua Alexandre Castro Soares E.N. 109, Ovar | Fast | 60 | 2 | 15.6% | 16.9% |
 | 6.2 | Atlante | Rua Alexandre Castro Soares E.N. 109, Ovar | AC | 22 | 1 | 0.0% | 0.0% |
-| 6.2 | Galp Power OPC | Travessa do Cedro, Mozelos, Santa Maria da Feira | AC | 22 | 2 | 7.4% | 5.6% |
-| 6.3 | Galp Power OPC | AV. JOÃO PAULO II, S/N, Nº 431, Vila Nova de Gaia | Fast | 100 | 2 | 8.6% | 3.7% |
-| 6.3 | Powerdot, S.A | Rua Santa Maria, Santa Maria da Feira | Fast | 49 | 2 | 7.4% | 10.5% |
-| 6.3 | Powerdot, S.A | Rua Santa Maria, Santa Maria da Feira | AC | 43 | 1 | 27.9% | 29.8% |
-| 6.3 | Powerdot, S.A | Rua do Murado 602, Santa Maria da Feira | Fast | 49 | 2 | 4.4% | 5.6% |
+| 6.2 | Galp Power OPC | Travessa do Cedro, Mozelos, Santa Maria da Feira | AC | 22 | 2 | 7.4% | 5.4% |
+| 6.3 | Galp Power OPC | AV. JOÃO PAULO II, S/N, Nº 431, Vila Nova de Gaia | Fast | 100 | 2 | 8.6% | 3.6% |
+| 6.3 | Powerdot, S.A | Rua Santa Maria, Santa Maria da Feira | Fast | 49 | 2 | 8.5% | 11.5% |
+| 6.3 | Powerdot, S.A | Rua Santa Maria, Santa Maria da Feira | AC | 43 | 1 | 29.3% | 30.0% |
+| 6.3 | Powerdot, S.A | Rua do Murado 602, Santa Maria da Feira | Fast | 49 | 2 | 4.2% | 5.4% |
 | 6.3 | Powerdot, S.A | Rua do Murado 602, Santa Maria da Feira | AC | 22 | 1 | 0.0% | 0.0% |
-| 6.8 | Galp Power OPC | Av Comendador Henrique Amorim, Santa Maria da Feira | AC | 22 | 2 | 0.0% | 0.0% |
-| 7.0 | EDP Comercial | Alameda Senhor da Pedra 1, Vila Nova de Gaia | AC | 22 | 2 | 50.4% | 28.5% |
-| 7.2 | Atlante | R. Dr. Carlos Costa 91, Vila Nova de Gaia | AC | 22 | 1 | 2.9% | 2.4% |
-| 7.2 | Atlante | R. Dr. Carlos Costa 91, Vila Nova de Gaia | Fast | 50 | 2 | 12.2% | 0.0% |
-| 7.2 | Atlante | R. Dr. Carlos Costa 91, Vila Nova de Gaia | AC | 22 | 1 | 2.7% | 2.5% |
-| 7.2 | Atlante | R. Dr. Carlos Costa 91, Vila Nova de Gaia | Fast | 50 | 2 | 10.0% | 0.0% |
+| 6.8 | Galp Power OPC | Av Comendador Henrique Amorim, Santa Maria da Feira | AC | 22 | 2 | 0.3% | 0.0% |
+| 7.0 | EDP Comercial | Alameda Senhor da Pedra 1, Vila Nova de Gaia | AC | 22 | 2 | 52.5% | 28.7% |
+| 7.2 | Atlante | R. Dr. Carlos Costa 91, Vila Nova de Gaia | AC | 22 | 1 | 2.4% | 2.3% |
+| 7.2 | Atlante | R. Dr. Carlos Costa 91, Vila Nova de Gaia | Fast | 50 | 2 | 12.9% | 0.0% |
+| 7.2 | Atlante | R. Dr. Carlos Costa 91, Vila Nova de Gaia | AC | 22 | 1 | 2.7% | 2.4% |
+| 7.2 | Atlante | R. Dr. Carlos Costa 91, Vila Nova de Gaia | Fast | 50 | 2 | 10.4% | 0.0% |
 | 7.2 | Powerdot, S.A | Rua Estr. Nacional Nº1, Santa Maria da Feira | Fast | 50 | 2 | 0.0% | 0.0% |
 | 7.2 | Powerdot, S.A | Rua Estr. Nacional Nº1, Santa Maria da Feira | AC | 43 | 1 | 1.0% | 0.8% |
 | 7.2 | Galp Power OPC | R. Jornal O Povo de Cortegaça 25, Ovar | AC | 22 | 2 | 1.7% | 0.0% |
 | 7.2 | Powerdot, S.A | R. Casas Queimadas 103, Vila Nova de Gaia | Fast | 100 | 2 | 0.0% | 0.0% |
 | 7.2 | Powerdot, S.A | R. Casas Queimadas 103, Vila Nova de Gaia | Fast | 100 | 2 | 2.5% | 0.0% |
-| 7.2 | Galp Power OPC | Rua Salvador Brandão, 1316, Vila Nova de Gaia | Fast | 50 | 2 | 17.1% | 21.0% |
-| 7.4 | Atlante Infra Portugal, S.A | Rua Boavista Business Park, 552 6, Vila Nova de Gaia | Fast | 60 | 2 | 5.9% | 8.1% |
-| 7.4 | Atlante Infra Portugal, S.A | Rua Boavista Business Park, 552 6, Vila Nova de Gaia | AC | 22 | 1 | 4.0% | 3.2% |
-| 7.4 | Atlante Infra Portugal, S.A | Rua Boavista Business Park, 552 6, Vila Nova de Gaia | Fast | 60 | 2 | 5.4% | 6.6% |
-| 7.4 | Atlante Infra Portugal, S.A | Rua Boavista Business Park, 552 6, Vila Nova de Gaia | AC | 22 | 1 | 5.1% | 4.1% |
+| 7.2 | Galp Power OPC | Rua Salvador Brandão, 1316, Vila Nova de Gaia | Fast | 50 | 2 | 18.2% | 22.3% |
+| 7.4 | Atlante Infra Portugal, S.A | Rua Boavista Business Park, 552 6, Vila Nova de Gaia | Fast | 60 | 2 | 7.1% | 10.0% |
+| 7.4 | Atlante Infra Portugal, S.A | Rua Boavista Business Park, 552 6, Vila Nova de Gaia | AC | 22 | 1 | 4.0% | 3.1% |
+| 7.4 | Atlante Infra Portugal, S.A | Rua Boavista Business Park, 552 6, Vila Nova de Gaia | Fast | 60 | 2 | 7.0% | 8.6% |
+| 7.4 | Atlante Infra Portugal, S.A | Rua Boavista Business Park, 552 6, Vila Nova de Gaia | AC | 22 | 1 | 5.1% | 3.9% |
 | 7.5 | Galp Power OPC | Largo Santo António, Rio Meão, Santa Maria da Feira | AC | 22 | 2 | 3.9% | 0.0% |
-| 7.5 | Modelo Continente Hipermercados, S.A. | Rua de Américo de Oliveira, Grijó | Fast | 50 | 2 | 2.9% | 0.0% |
-| 7.5 | Modelo Continente Hipermercados, S.A. | Rua de Américo de Oliveira, Grijó | Fast | 120 | 2 | 17.0% | 4.8% |
-| 7.5 | Galp Power OPC | R. do Clube de Campismo Os Nortenhos, Ovar | AC | 22 | 2 | 41.5% | 4.0% |
-| 7.7 | Prio.E Mobility Solutions, Lda | Avenida Doutor Moreira Sousa, R. Feiteira, Vila Nova de Gaia | Fast | 180 | 2 | 14.0% | 4.8% |
-| 7.7 | Galp Power OPC | Largo das Alminhas das Barrancas, Vila Nova de Gaia | Fast | 50 | 2 | 15.2% | 19.4% |
-| 7.7 | Galp Power OPC | Largo das Alminhas das Barrancas, Vila Nova de Gaia | AC | 43 | 1 | 34.9% | 34.7% |
+| 7.5 | Modelo Continente Hipermercados, S.A. | Rua de Américo de Oliveira, Grijó | Fast | 50 | 2 | 3.3% | 0.0% |
+| 7.5 | Modelo Continente Hipermercados, S.A. | Rua de Américo de Oliveira, Grijó | Fast | 120 | 2 | 18.1% | 4.6% |
+| 7.5 | Galp Power OPC | R. do Clube de Campismo Os Nortenhos, Ovar | AC | 22 | 2 | 42.0% | 3.8% |
+| 7.7 | Prio.E Mobility Solutions, Lda | Avenida Doutor Moreira Sousa, R. Feiteira, Vila Nova de Gaia | Fast | 180 | 2 | 13.8% | 4.6% |
+| 7.7 | Galp Power OPC | Largo das Alminhas das Barrancas, Vila Nova de Gaia | Fast | 50 | 2 | 16.2% | 20.8% |
+| 7.7 | Galp Power OPC | Largo das Alminhas das Barrancas, Vila Nova de Gaia | AC | 43 | 1 | 32.9% | 33.1% |
 | 7.7 | Galp Power OPC | Rua Central, Lourosa, Santa Maria da Feira | AC | 22 | 2 | 0.0% | 0.0% |
 
 All stations are in [stations.csv](stations.csv). Source: NAP Portugal / MOBI.E.

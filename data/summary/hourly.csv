@@ -1880,22 +1880,22 @@ date,hour,group,readings,points_in_use,points_free,share_in_use,most_in_use_at_o
 2026-12-30,0,"All 22 kW and slower, 5-15 km",2,60,489,0.1093,31
 2026-12-30,0,"All fast, 15-30 km",2,169,1485,0.1022,91
 2026-12-30,0,"All 22 kW and slower, 15-30 km",2,129,1494,0.0795,65
-2026-12-30,1,MAR Shopping: Tesla,2,16,24,0.4000,13
-2026-12-30,1,MAR Shopping: other fast (Galp),2,0,8,0.0000,0
-2026-12-30,1,MAR Shopping: 22 kW and slower (Galp),2,0,108,0.0000,0
-2026-12-30,1,Around MAR Shopping (1.2 km): fast,2,2,46,0.0417,1
-2026-12-30,1,"Parque Nascente, Rio Tinto: Tesla",2,16,14,0.5333,9
-2026-12-30,1,NorteShopping: fast,2,2,8,0.2000,1
-2026-12-30,1,NorteShopping: 22 kW and slower,2,2,50,0.0385,1
-2026-12-30,1,"Continente Matosinhos, next to NorteShopping: fast",2,0,60,0.0000,0
-2026-12-30,1,Around NorteShopping (1.2 km): other fast,2,0,30,0.0000,0
-2026-12-30,1,Espinho: fast,2,3,20,0.1304,2
-2026-12-30,1,Espinho: 22 kW and slower,2,2,24,0.0769,2
-2026-12-30,1,"Beach, Rua 2 (1 km): fast",2,1,14,0.0667,1
-2026-12-30,1,"Beach, Rua 2 (1 km): 22 kW and slower",2,2,14,0.1250,2
-2026-12-30,1,"All fast, 0-5 km",2,7,81,0.0795,4
-2026-12-30,1,"All 22 kW and slower, 0-5 km",2,6,58,0.0938,4
-2026-12-30,1,"All fast, 5-15 km",2,33,562,0.0555,17
-2026-12-30,1,"All 22 kW and slower, 5-15 km",2,61,487,0.1113,31
-2026-12-30,1,"All fast, 15-30 km",2,119,1538,0.0718,65
-2026-12-30,1,"All 22 kW and slower, 15-30 km",2,127,1498,0.0782,65
+2026-12-30,1,MAR Shopping: Tesla,3,17,43,0.2833,13
+2026-12-30,1,MAR Shopping: other fast (Galp),3,0,12,0.0000,0
+2026-12-30,1,MAR Shopping: 22 kW and slower (Galp),3,0,162,0.0000,0
+2026-12-30,1,Around MAR Shopping (1.2 km): fast,3,5,67,0.0694,3
+2026-12-30,1,"Parque Nascente, Rio Tinto: Tesla",3,24,21,0.5333,9
+2026-12-30,1,NorteShopping: fast,3,2,13,0.1333,1
+2026-12-30,1,NorteShopping: 22 kW and slower,3,3,75,0.0385,1
+2026-12-30,1,"Continente Matosinhos, next to NorteShopping: fast",3,2,88,0.0222,2
+2026-12-30,1,Around NorteShopping (1.2 km): other fast,3,2,43,0.0444,2
+2026-12-30,1,Espinho: fast,3,4,31,0.1143,2
+2026-12-30,1,Espinho: 22 kW and slower,3,2,38,0.0500,2
+2026-12-30,1,"Beach, Rua 2 (1 km): fast",3,1,22,0.0435,1
+2026-12-30,1,"Beach, Rua 2 (1 km): 22 kW and slower",3,2,23,0.0800,2
+2026-12-30,1,"All fast, 0-5 km",3,11,121,0.0833,4
+2026-12-30,1,"All 22 kW and slower, 0-5 km",3,8,89,0.0825,4
+2026-12-30,1,"All fast, 5-15 km",3,46,846,0.0516,17
+2026-12-30,1,"All 22 kW and slower, 5-15 km",3,93,730,0.1130,32
+2026-12-30,1,"All fast, 15-30 km",3,177,2302,0.0714,65
+2026-12-30,1,"All 22 kW and slower, 15-30 km",3,188,2250,0.0771,65

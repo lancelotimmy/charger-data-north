@@ -2222,3 +2222,22 @@ date,hour,group,readings,points_in_use,points_free,share_in_use,most_in_use_at_o
 2026-12-30,18,"All 22 kW and slower, 5-15 km",2,120,438,0.2151,66
 2026-12-30,18,"All fast, 15-30 km",2,446,1184,0.2736,225
 2026-12-30,18,"All 22 kW and slower, 15-30 km",2,370,1257,0.2274,185
+2026-12-30,19,MAR Shopping: Tesla,1,14,6,0.7000,14
+2026-12-30,19,MAR Shopping: other fast (Galp),1,4,0,1.0000,4
+2026-12-30,19,MAR Shopping: 22 kW and slower (Galp),1,37,16,0.6981,37
+2026-12-30,19,Around MAR Shopping (1.2 km): fast,1,4,17,0.1905,4
+2026-12-30,19,"Parque Nascente, Rio Tinto: Tesla",1,10,5,0.6667,10
+2026-12-30,19,NorteShopping: fast,1,3,2,0.6000,3
+2026-12-30,19,NorteShopping: 22 kW and slower,1,5,22,0.1852,5
+2026-12-30,19,"Continente Matosinhos, next to NorteShopping: fast",1,24,7,0.7742,24
+2026-12-30,19,Around NorteShopping (1.2 km): other fast,1,2,12,0.1429,2
+2026-12-30,19,Espinho: fast,1,2,10,0.1667,2
+2026-12-30,19,Espinho: 22 kW and slower,1,2,13,0.1333,2
+2026-12-30,19,"Beach, Rua 2 (1 km): fast",1,1,7,0.1250,1
+2026-12-30,19,"Beach, Rua 2 (1 km): 22 kW and slower",1,2,7,0.2222,2
+2026-12-30,19,"All fast, 0-5 km",1,9,35,0.2045,9
+2026-12-30,19,"All 22 kW and slower, 0-5 km",1,3,31,0.0882,3
+2026-12-30,19,"All fast, 5-15 km",1,71,222,0.2423,71
+2026-12-30,19,"All 22 kW and slower, 5-15 km",1,46,233,0.1649,46
+2026-12-30,19,"All fast, 15-30 km",1,230,578,0.2847,230
+2026-12-30,19,"All 22 kW and slower, 15-30 km",1,173,646,0.2112,173

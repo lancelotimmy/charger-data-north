@@ -8,9 +8,9 @@ HRZ-ESP-90001|ESP-90001-2,HRZ-ESP-90001,"Powerdot, S.A",Rua 11,Espinho,41.010284
 REP-ESP-00008|ESP-00008-01,REP-ESP-00008,REPSOL Portuguesa Lda,"Avenida 24, nº 316",Espinho,41.010986,-8.638267,0.44,30.0,0,1
 REP-ESP-00008|ESP-00008-02,REP-ESP-00008,REPSOL Portuguesa Lda,"Avenida 24, nº 316",Espinho,41.010986,-8.638267,0.44,30.0,0,1
 REP-ESP-00008|ESP-00008-03,REP-ESP-00008,REPSOL Portuguesa Lda,"Avenida 24, nº 316",Espinho,41.010986,-8.638267,0.44,22.0,1,1
-ATL-ESP-00011|ESP-00011-01,ATL-ESP-00011,Atlante,"R. 20 1286,",Espinho,41.00207,-8.640221,0.62,22.0,1,1
-ATL-ESP-00011|ESP-00011-02,ATL-ESP-00011,Atlante,"R. 20 1286,",Espinho,41.00207,-8.640221,0.62,50.0,0,1
-ATL-ESP-00011|ESP-00011-03,ATL-ESP-00011,Atlante,"R. 20 1286,",Espinho,41.00207,-8.640221,0.62,50.0,0,1
+ATL-ESP-00011|ESP-00011-01,ATL-ESP-00011,"Atlante Infra Portugal, S.A","R. 20 1286,",Espinho,41.00207,-8.640221,0.62,22.0,1,1
+ATL-ESP-00011|ESP-00011-02,ATL-ESP-00011,"Atlante Infra Portugal, S.A","R. 20 1286,",Espinho,41.00207,-8.640221,0.62,50.0,0,1
+ATL-ESP-00011|ESP-00011-03,ATL-ESP-00011,"Atlante Infra Portugal, S.A","R. 20 1286,",Espinho,41.00207,-8.640221,0.62,50.0,0,1
 GLP-ESP-00016|ESP-00016-01,GLP-ESP-00016,Galp Power OPC,Rua 43,Espinho,41.000134,-8.638972,0.85,50.0,0,1
 GLP-ESP-00016|ESP-00016-02,GLP-ESP-00016,Galp Power OPC,Rua 43,Espinho,41.000134,-8.638972,0.85,50.0,0,1
 GLP-ESP-00016|ESP-00016-03,GLP-ESP-00016,Galp Power OPC,Rua 43,Espinho,41.000134,-8.638972,0.85,43.0,1,1
@@ -38,8 +38,8 @@ REP-ESP-00017|ESP-00017-03,REP-ESP-00017,REPSOL Portuguesa Lda,"Saída Sul De Es
 ATL-VNG-00135|VNG-00135-01,ATL-VNG-00135,Atlante,"Estr. Brito,",Vila Nova de Gaia,41.02723,-8.635868,2.22,22.0,1,1
 ATL-VNG-00135|VNG-00135-02,ATL-VNG-00135,Atlante,"Estr. Brito,",Vila Nova de Gaia,41.02723,-8.635868,2.22,50.0,0,1
 ATL-VNG-00135|VNG-00135-03,ATL-VNG-00135,Atlante,"Estr. Brito,",Vila Nova de Gaia,41.02723,-8.635868,2.22,50.0,0,1
-FCT-VNG-00178|537,FCT-VNG-00178,Iberdrola | BP Pulse,"Av. da Liberdade, 213",Vila Nova de Gaia,41.028015,-8.641815,2.27,50.0,0,1
-FCT-VNG-00178|538,FCT-VNG-00178,Iberdrola | BP Pulse,"Av. da Liberdade, 213",Vila Nova de Gaia,41.028015,-8.641815,2.27,50.0,0,1
+FCT-VNG-00178|537,FCT-VNG-00178,Iberdrola | bp pulse,"Av. da Liberdade, 213",Vila Nova de Gaia,41.028015,-8.641815,2.27,50.0,0,1
+FCT-VNG-00178|538,FCT-VNG-00178,Iberdrola | bp pulse,"Av. da Liberdade, 213",Vila Nova de Gaia,41.028015,-8.641815,2.27,50.0,0,1
 HRZ-VNG-00114|VNG-00114-01,HRZ-VNG-00114,"Powerdot, S.A",Av. Liberdade 212,Vila Nova de Gaia,41.029514,-8.6421795,2.44,50.0,0,1
 HRZ-VNG-00114|VNG-00114-02,HRZ-VNG-00114,"Powerdot, S.A",Av. Liberdade 212,Vila Nova de Gaia,41.029514,-8.6421795,2.44,160.0,0,1
 HRZ-VNG-00114|VNG-00114-03,HRZ-VNG-00114,"Powerdot, S.A",Av. Liberdade 212,Vila Nova de Gaia,41.029514,-8.6421795,2.44,22.0,1,1
@@ -77,9 +77,9 @@ GLP-OVR-00026|OVR-00026-01,GLP-OVR-00026,Galp Power OPC,"R. de Gondesende 1565, 
 GLP-OVR-00026|OVR-00026-02,GLP-OVR-00026,Galp Power OPC,"R. de Gondesende 1565, 3885-469 Esmoriz",Ovar,40.9723,-8.609183,4.75,350.0,0,1
 GLP-OVR-00026|OVR-00026-03,GLP-OVR-00026,Galp Power OPC,"R. de Gondesende 1565, 3885-469 Esmoriz",Ovar,40.9723,-8.609183,4.75,350.0,0,1
 GLP-OVR-00026|OVR-00026-04,GLP-OVR-00026,Galp Power OPC,"R. de Gondesende 1565, 3885-469 Esmoriz",Ovar,40.9723,-8.609183,4.75,350.0,0,1
-ATL-VFR-00081|VFR-00081-01,ATL-VFR-00081,Atlante,R. Valado,Santa Maria da Feira,40.98557,-8.590103,4.92,22.0,1,1
-ATL-VFR-00081|VFR-00081-02,ATL-VFR-00081,Atlante,R. Valado,Santa Maria da Feira,40.98557,-8.590103,4.92,50.0,0,1
-ATL-VFR-00081|VFR-00081-03,ATL-VFR-00081,Atlante,R. Valado,Santa Maria da Feira,40.98557,-8.590103,4.92,50.0,0,1
+ATL-VFR-00081|VFR-00081-01,ATL-VFR-00081,"Atlante Infra Portugal, S.A",R. Valado,Santa Maria da Feira,40.98557,-8.590103,4.92,22.0,1,1
+ATL-VFR-00081|VFR-00081-02,ATL-VFR-00081,"Atlante Infra Portugal, S.A",R. Valado,Santa Maria da Feira,40.98557,-8.590103,4.92,50.0,0,1
+ATL-VFR-00081|VFR-00081-03,ATL-VFR-00081,"Atlante Infra Portugal, S.A",R. Valado,Santa Maria da Feira,40.98557,-8.590103,4.92,50.0,0,1
 CNT-4578PL0001|4578PL0001.01,CNT-4578PL0001,"Modelo Continente Hipermercados, S.A.",R. da Estação 45,Esmoriz,40.962105,-8.628171,5.17,7.0,1,1
 CNT-4578PL0001|4578PL0001.02,CNT-4578PL0001,"Modelo Continente Hipermercados, S.A.",R. da Estação 45,Esmoriz,40.962105,-8.628171,5.17,7.0,1,1
 CNT-4578PR0002|4578PR0002.01,CNT-4578PR0002,"Modelo Continente Hipermercados, S.A.",R. da Estação 45,Esmoriz,40.962105,-8.628171,5.17,50.0,0,1
@@ -101,9 +101,9 @@ HRZ-VNG-00094|VNG-00094-02,HRZ-VNG-00094,"Powerdot, S.A",R. Heróis da Pátria 9
 HRZ-VNG-00094|VNG-00094-03,HRZ-VNG-00094,"Powerdot, S.A",R. Heróis da Pátria 956,Vila Nova de Gaia,41.059586,-8.645601,5.79,49.0,0,1
 HRZ-VNG-00074|VNG-00074-01,HRZ-VNG-00074,"Powerdot, S.A",Rua 25 de Abril 483,Vila Nova de Gaia,41.016853,-8.572693,5.82,7.4,1,1
 HRZ-VNG-00074|VNG-00074-02,HRZ-VNG-00074,"Powerdot, S.A",Rua 25 de Abril 483,Vila Nova de Gaia,41.016853,-8.572693,5.82,7.4,1,1
-FCT-OVR-00022|361,FCT-OVR-00022,Iberdrola | BP Pulse,Av. 29 de Marco 654 Esmoriz,Ovar,40.95592,-8.626354,5.88,150.0,0,1
-FCT-OVR-00022|362,FCT-OVR-00022,Iberdrola | BP Pulse,Av. 29 de Marco 654 Esmoriz,Ovar,40.95592,-8.626354,5.88,80.0,0,1
-FCT-OVR-00022|363,FCT-OVR-00022,Iberdrola | BP Pulse,Av. 29 de Marco 654 Esmoriz,Ovar,40.95592,-8.626354,5.88,150.0,0,1
+FCT-OVR-00022|361,FCT-OVR-00022,Iberdrola | bp pulse,Av. 29 de Marco 654 Esmoriz,Ovar,40.95592,-8.626354,5.88,150.0,0,1
+FCT-OVR-00022|362,FCT-OVR-00022,Iberdrola | bp pulse,Av. 29 de Marco 654 Esmoriz,Ovar,40.95592,-8.626354,5.88,80.0,0,1
+FCT-OVR-00022|363,FCT-OVR-00022,Iberdrola | bp pulse,Av. 29 de Marco 654 Esmoriz,Ovar,40.95592,-8.626354,5.88,150.0,0,1
 GLP-VFR-00100|VFR-00100-01,GLP-VFR-00100,Galp Power OPC,"R. Gesto S/N, 4535-201 Mozelos",Santa Maria da Feira,40.993828,-8.572815,5.92,22.0,1,1
 GLP-VFR-00100|VFR-00100-02,GLP-VFR-00100,Galp Power OPC,"R. Gesto S/N, 4535-201 Mozelos",Santa Maria da Feira,40.993828,-8.572815,5.92,50.0,0,1
 GLP-VFR-00100|VFR-00100-03,GLP-VFR-00100,Galp Power OPC,"R. Gesto S/N, 4535-201 Mozelos",Santa Maria da Feira,40.993828,-8.572815,5.92,50.0,0,1
@@ -306,12 +306,12 @@ GLP-VFR-00060|VFR-00060-02,GLP-VFR-00060,Galp Power OPC,Rua Dr. Alfredo Valente 
 EDP-VNG-00161|PT-EDP-EVNG-00161-1,EDP-VNG-00161,EDP Comercial,Rua José Gomes Soares 1,Vila Nova de Gaia,41.108353,-8.620796,11.33,120.0,0,1
 EDP-VNG-00161|PT-EDP-EVNG-00161-2,EDP-VNG-00161,EDP Comercial,Rua José Gomes Soares 1,Vila Nova de Gaia,41.108353,-8.620796,11.33,120.0,0,1
 EDP-VNG-00161|PT-EDP-EVNG-00161-3,EDP-VNG-00161,EDP Comercial,Rua José Gomes Soares 1,Vila Nova de Gaia,41.108353,-8.620796,11.33,22.0,1,1
-FCT-VNG-00173|539,FCT-VNG-00173,Iberdrola | BP Pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,150.0,0,1
-FCT-VNG-00173|540,FCT-VNG-00173,Iberdrola | BP Pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,80.0,0,1
-FCT-VNG-00173|541,FCT-VNG-00173,Iberdrola | BP Pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,150.0,0,1
-FCT-VNG-00174|542,FCT-VNG-00174,Iberdrola | BP Pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,300.0,0,1
-FCT-VNG-00174|543,FCT-VNG-00174,Iberdrola | BP Pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,80.0,0,1
-FCT-VNG-00174|544,FCT-VNG-00174,Iberdrola | BP Pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,300.0,0,1
+FCT-VNG-00173|539,FCT-VNG-00173,Iberdrola | bp pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,150.0,0,1
+FCT-VNG-00173|540,FCT-VNG-00173,Iberdrola | bp pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,80.0,0,1
+FCT-VNG-00173|541,FCT-VNG-00173,Iberdrola | bp pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,150.0,0,1
+FCT-VNG-00174|542,FCT-VNG-00174,Iberdrola | bp pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,300.0,0,1
+FCT-VNG-00174|543,FCT-VNG-00174,Iberdrola | bp pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,80.0,0,1
+FCT-VNG-00174|544,FCT-VNG-00174,Iberdrola | bp pulse,R. Escola do Maninho 260,Vila Nova de Gaia,41.109272,-8.632007,11.33,300.0,0,1
 EDP-VNG-00231|PT-EDP-EVNG-00231-1,EDP-VNG-00231,EDP Comercial,"Rua Colectividades, 36 1",Vila Nova de Gaia,41.102005,-8.589782,11.34,120.0,0,1
 EDP-VNG-00231|PT-EDP-EVNG-00231-2,EDP-VNG-00231,EDP Comercial,"Rua Colectividades, 36 1",Vila Nova de Gaia,41.102005,-8.589782,11.34,120.0,0,1
 GLP-VFR-00096|VFR-00096-01,GLP-VFR-00096,Galp Power OPC,Rua Vale de Santo Andrý,Santa Maria da Feira,40.93104,-8.551842,11.34,50.0,0,1
@@ -359,33 +359,33 @@ CNT-7679PR0003|7679PR0003.01,CNT-7679PR0003,"Modelo Continente Hipermercados, S.
 CNT-7679PR0003|7679PR0003.02,CNT-7679PR0003,"Modelo Continente Hipermercados, S.A.","Rua das, R. Colectividades",Vila Nova de Gaia,41.102325,-8.587225,11.46,120.0,0,1
 GLP-VFR-00037|VFR-00037-01,GLP-VFR-00037,Galp Power OPC,Rua António Martins Soares Leite,Santa Maria da Feira,40.940754,-8.537076,11.46,22.0,1,1
 GLP-VFR-00037|VFR-00037-02,GLP-VFR-00037,Galp Power OPC,Rua António Martins Soares Leite,Santa Maria da Feira,40.940754,-8.537076,11.46,22.0,1,1
-FCT-OVR-00028|708,FCT-OVR-00028,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
-FCT-OVR-00028|709,FCT-OVR-00028,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
-FCT-OVR-00029|711,FCT-OVR-00029,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
-FCT-OVR-00029|712,FCT-OVR-00029,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
-FCT-OVR-00030|705,FCT-OVR-00030,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
-FCT-OVR-00030|706,FCT-OVR-00030,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,80.0,0,1
-FCT-OVR-00030|707,FCT-OVR-00030,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
-FCT-OVR-00031|714,FCT-OVR-00031,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
-FCT-OVR-00031|715,FCT-OVR-00031,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,80.0,0,1
-FCT-OVR-00031|716,FCT-OVR-00031,Iberdrola | BP Pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
+FCT-OVR-00028|708,FCT-OVR-00028,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
+FCT-OVR-00028|709,FCT-OVR-00028,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
+FCT-OVR-00029|711,FCT-OVR-00029,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
+FCT-OVR-00029|712,FCT-OVR-00029,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
+FCT-OVR-00030|705,FCT-OVR-00030,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
+FCT-OVR-00030|706,FCT-OVR-00030,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,80.0,0,1
+FCT-OVR-00030|707,FCT-OVR-00030,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
+FCT-OVR-00031|714,FCT-OVR-00031,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
+FCT-OVR-00031|715,FCT-OVR-00031,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,80.0,0,1
+FCT-OVR-00031|716,FCT-OVR-00031,Iberdrola | bp pulse,"Est. Nac. Nº 109, Olho Marinho Ovar,",Ovar,40.905064,-8.612513,11.65,150.0,0,1
 EDP-VFR-00088|PT-EDP-EVFR-00088-1,EDP-VFR-00088,EDP Comercial,R. Zona Industrial 1,Santa Maria da Feira,40.916313,-8.569409,11.8,30.0,0,1
-FCT-OVR-00037|68,FCT-OVR-00037,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
-FCT-OVR-00037|69,FCT-OVR-00037,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
-FCT-OVR-00038|70,FCT-OVR-00038,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
-FCT-OVR-00038|71,FCT-OVR-00038,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
-FCT-OVR-00039|72,FCT-OVR-00039,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
-FCT-OVR-00039|73,FCT-OVR-00039,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
-FCT-OVR-00040|74,FCT-OVR-00040,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
-FCT-OVR-00040|75,FCT-OVR-00040,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
-FCT-OVR-00033|60,FCT-OVR-00033,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
-FCT-OVR-00033|61,FCT-OVR-00033,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
-FCT-OVR-00034|62,FCT-OVR-00034,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
-FCT-OVR-00034|63,FCT-OVR-00034,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
-FCT-OVR-00035|64,FCT-OVR-00035,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
-FCT-OVR-00035|65,FCT-OVR-00035,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
-FCT-OVR-00036|66,FCT-OVR-00036,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
-FCT-OVR-00036|67,FCT-OVR-00036,Iberdrola | BP Pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
+FCT-OVR-00037|68,FCT-OVR-00037,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
+FCT-OVR-00037|69,FCT-OVR-00037,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
+FCT-OVR-00038|70,FCT-OVR-00038,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
+FCT-OVR-00038|71,FCT-OVR-00038,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
+FCT-OVR-00039|72,FCT-OVR-00039,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
+FCT-OVR-00039|73,FCT-OVR-00039,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
+FCT-OVR-00040|74,FCT-OVR-00040,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
+FCT-OVR-00040|75,FCT-OVR-00040,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.904926,-8.605265,11.8,400.0,0,1
+FCT-OVR-00033|60,FCT-OVR-00033,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
+FCT-OVR-00033|61,FCT-OVR-00033,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
+FCT-OVR-00034|62,FCT-OVR-00034,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
+FCT-OVR-00034|63,FCT-OVR-00034,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
+FCT-OVR-00035|64,FCT-OVR-00035,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
+FCT-OVR-00035|65,FCT-OVR-00035,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
+FCT-OVR-00036|66,FCT-OVR-00036,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
+FCT-OVR-00036|67,FCT-OVR-00036,Iberdrola | bp pulse,"A29 - Km 26,6",Ovar,40.90496,-8.603639,11.84,400.0,0,1
 GLP-VNG-00202|VNG-00202-01,GLP-VNG-00202,Galp Power OPC,Rua São Bartolomeu,Vila Nova de Gaia,41.107857,-8.59356,11.84,22.0,1,1
 GLP-VNG-00202|VNG-00202-02,GLP-VNG-00202,Galp Power OPC,Rua São Bartolomeu,Vila Nova de Gaia,41.107857,-8.59356,11.84,50.0,0,1
 GLP-VNG-00202|VNG-00202-03,GLP-VNG-00202,Galp Power OPC,Rua São Bartolomeu,Vila Nova de Gaia,41.107857,-8.59356,11.84,50.0,0,1
@@ -397,8 +397,8 @@ CNT-1501PR0002|1501PR0002.01,CNT-1501PR0002,,Parque Exterior,Santa Maria da Feir
 CNT-1501PR0002|1501PR0002.02,CNT-1501PR0002,,Parque Exterior,Santa Maria da Feira,40.926144,-8.548988,11.9,50.0,0,1
 CNT-1501PR0003|1501PR0003.01,CNT-1501PR0003,"Modelo Continente Hipermercados, S.A.",R. Comendador Sá Couto,Santa Maria da Feira,40.926964,-8.545066,12.05,120.0,0,1
 CNT-1501PR0003|1501PR0003.02,CNT-1501PR0003,"Modelo Continente Hipermercados, S.A.",R. Comendador Sá Couto,Santa Maria da Feira,40.926964,-8.545066,12.05,120.0,0,1
-ATL-VNG-00169|VNG-00169-01,ATL-VNG-00169,Atlante,Avenida Poeta Eugénio de Andrade,Vila Nova de Gaia,41.11622,-8.64788,12.09,60.0,0,1
-ATL-VNG-00169|VNG-00169-02,ATL-VNG-00169,Atlante,Avenida Poeta Eugénio de Andrade,Vila Nova de Gaia,41.11622,-8.64788,12.09,50.0,0,1
+ATL-VNG-00169|VNG-00169-01,ATL-VNG-00169,"Atlante Infra Portugal, S.A",Avenida Poeta Eugénio de Andrade,Vila Nova de Gaia,41.11622,-8.64788,12.09,60.0,0,1
+ATL-VNG-00169|VNG-00169-02,ATL-VNG-00169,"Atlante Infra Portugal, S.A",Avenida Poeta Eugénio de Andrade,Vila Nova de Gaia,41.11622,-8.64788,12.09,50.0,0,1
 PRI-VNG-00187|VNG-00187-01,PRI-VNG-00187,"Prio.E Mobility Solutions, Lda","Av.Poeta Eugénio de Andrade, Vila Nova deGaia",Vila Nova de Gaia,41.116875,-8.647021,12.16,150.0,0,1
 PRI-VNG-00187|VNG-00187-02,PRI-VNG-00187,"Prio.E Mobility Solutions, Lda","Av.Poeta Eugénio de Andrade, Vila Nova deGaia",Vila Nova de Gaia,41.116875,-8.647021,12.16,150.0,0,1
 PRI-VNG-00043|VNG-00043-1,PRI-VNG-00043,"Prio.E Mobility Solutions, Lda",Avenida Poeta Eugénio de Andrade,Vila Nova de Gaia,41.117058,-8.64705,12.18,50.0,0,1
@@ -411,9 +411,9 @@ GLP-VFR-00056|VFR-00056-03,GLP-VFR-00056,Galp Power OPC,Avenida Dr. Belchior Car
 CNT-4552PR0002|4552PR0002.01,CNT-4552PR0002,"Modelo Continente Hipermercados, S.A.",Parque Coberto - Piso -1,Vila Nova de Gaia,41.11663,-8.661818,12.25,120.0,0,1
 CNT-4552PR0002|4552PR0002.02,CNT-4552PR0002,"Modelo Continente Hipermercados, S.A.",Parque Coberto - Piso -1,Vila Nova de Gaia,41.11663,-8.661818,12.25,50.0,0,1
 CNT-4552PR0002|4552PR0002.03,CNT-4552PR0002,"Modelo Continente Hipermercados, S.A.",Parque Coberto - Piso -1,Vila Nova de Gaia,41.11663,-8.661818,12.25,120.0,0,1
-ATL-VNG-00142|VNG-00142-01,ATL-VNG-00142,Atlante,R. Cravel 34,Vila Nova de Gaia,41.11361,-8.600928,12.26,50.0,0,1
-ATL-VNG-00142|VNG-00142-02,ATL-VNG-00142,Atlante,R. Cravel 34,Vila Nova de Gaia,41.11361,-8.600928,12.26,60.0,0,1
-ATL-VNG-00142|VNG-00142-03,ATL-VNG-00142,Atlante,R. Cravel 34,Vila Nova de Gaia,41.11361,-8.600928,12.26,22.0,1,1
+ATL-VNG-00142|VNG-00142-01,ATL-VNG-00142,"Atlante Infra Portugal, S.A",R. Cravel 34,Vila Nova de Gaia,41.11361,-8.600928,12.26,50.0,0,1
+ATL-VNG-00142|VNG-00142-02,ATL-VNG-00142,"Atlante Infra Portugal, S.A",R. Cravel 34,Vila Nova de Gaia,41.11361,-8.600928,12.26,60.0,0,1
+ATL-VNG-00142|VNG-00142-03,ATL-VNG-00142,"Atlante Infra Portugal, S.A",R. Cravel 34,Vila Nova de Gaia,41.11361,-8.600928,12.26,22.0,1,1
 CNT-4552PL0001|4552PL0001.01,CNT-4552PL0001,"Modelo Continente Hipermercados, S.A.",Parque Coberto - Piso -1,Vila Nova de Gaia,41.11671,-8.661818,12.26,22.0,1,1
 CNT-4552PL0001|4552PL0001.02,CNT-4552PL0001,"Modelo Continente Hipermercados, S.A.",Parque Coberto - Piso -1,Vila Nova de Gaia,41.11671,-8.661818,12.26,22.0,1,1
 GLP-VNG-00027|VNG-00027-01,GLP-VNG-00027,Galp Power OPC,R. PARTICULAR DE SANTO ANTÓNIO,Vila Nova de Gaia,41.116974,-8.622777,12.26,11.0,1,1
@@ -423,8 +423,8 @@ GLP-VNG-00028|VNG-00028-02,GLP-VNG-00028,Galp Power OPC,R. PARTICULAR DE SANTO A
 GLP-VNG-00198|VNG-00198-01,GLP-VNG-00198,Galp Power OPC,"Av. Vasco da Gama - E.N. 222, km 5,9",Vila Nova de Gaia,41.09451,-8.551052,12.26,22.0,1,1
 GLP-VNG-00198|VNG-00198-02,GLP-VNG-00198,Galp Power OPC,"Av. Vasco da Gama - E.N. 222, km 5,9",Vila Nova de Gaia,41.09451,-8.551052,12.26,50.0,0,1
 GLP-VNG-00198|VNG-00198-03,GLP-VNG-00198,Galp Power OPC,"Av. Vasco da Gama - E.N. 222, km 5,9",Vila Nova de Gaia,41.09451,-8.551052,12.26,50.0,0,1
-GLP-VNG-90010|VNG-90010-01,GLP-VNG-90010,Galp Power OPC,TRAVESSA DE PONTE PEREIRO,Vila Nova de Gaia,41.09425,-8.550147,12.28,7.4,1,1
-GLP-VNG-90010|VNG-90010-02,GLP-VNG-90010,Galp Power OPC,TRAVESSA DE PONTE PEREIRO,Vila Nova de Gaia,41.09425,-8.550147,12.28,7.4,1,1
+GLP-VNG-90010|VNG-90010-01,GLP-VNG-90010,Galp Power,TRAVESSA DE PONTE PEREIRO,Vila Nova de Gaia,41.09425,-8.550147,12.28,7.4,1,1
+GLP-VNG-90010|VNG-90010-02,GLP-VNG-90010,Galp Power,TRAVESSA DE PONTE PEREIRO,Vila Nova de Gaia,41.09425,-8.550147,12.28,7.4,1,1
 EDP-VNG-00176|PT-EDP-EVNG-00176-1,EDP-VNG-00176,EDP Comercial,R. Florinda Gomes 191,Vila Nova de Gaia,41.117905,-8.62808,12.31,22.0,1,1
 EDP-VNG-00176|PT-EDP-EVNG-00176-2,EDP-VNG-00176,EDP Comercial,R. Florinda Gomes 191,Vila Nova de Gaia,41.117905,-8.62808,12.31,22.0,1,1
 GLP-OVR-00048|OVR-00048-01,GLP-OVR-00048,Galp Power OPC,"R. do Navega N 214, 3885-183 Arada",Ovar,40.8984,-8.617102,12.31,22.0,1,1
@@ -552,9 +552,9 @@ HRZ-VNG-00262|VNG-00262-01,HRZ-VNG-00262,"Powerdot, S.A",Av. Eng. Ludgero Marque
 HRZ-VNG-00262|VNG-00262-02,HRZ-VNG-00262,"Powerdot, S.A",Av. Eng. Ludgero Marques,Vila Nova de Gaia,41.1274,-8.628471,13.36,300.0,0,1
 HRZ-VNG-00262|VNG-00262-03,HRZ-VNG-00262,"Powerdot, S.A",Av. Eng. Ludgero Marques,Vila Nova de Gaia,41.1274,-8.628471,13.36,300.0,0,1
 HRZ-VNG-00262|VNG-00262-04,HRZ-VNG-00262,"Powerdot, S.A",Av. Eng. Ludgero Marques,Vila Nova de Gaia,41.1274,-8.628471,13.36,300.0,0,1
-GLP-VNG-00199|VNG-00199-01,GLP-VNG-00199,Galp Power OPC,"Rua Nova de Alvites, n, 231,",Vila Nova de Gaia,41.127617,-8.650932,13.37,22.0,1,1
-GLP-VNG-00199|VNG-00199-02,GLP-VNG-00199,Galp Power OPC,"Rua Nova de Alvites, n, 231,",Vila Nova de Gaia,41.127617,-8.650932,13.37,50.0,0,1
-GLP-VNG-00199|VNG-00199-03,GLP-VNG-00199,Galp Power OPC,"Rua Nova de Alvites, n, 231,",Vila Nova de Gaia,41.127617,-8.650932,13.37,50.0,0,1
+GLP-VNG-00199|VNG-00199-01,GLP-VNG-00199,Galp Power,"Rua Nova de Alvites, n, 231,",Vila Nova de Gaia,41.127617,-8.650932,13.37,22.0,1,1
+GLP-VNG-00199|VNG-00199-02,GLP-VNG-00199,Galp Power,"Rua Nova de Alvites, n, 231,",Vila Nova de Gaia,41.127617,-8.650932,13.37,50.0,0,1
+GLP-VNG-00199|VNG-00199-03,GLP-VNG-00199,Galp Power,"Rua Nova de Alvites, n, 231,",Vila Nova de Gaia,41.127617,-8.650932,13.37,50.0,0,1
 REP-VNG-00095|VNG-00095-01,REP-VNG-00095,REPSOL Portuguesa Lda,"Av. Da República, n.º 1435",Vila Nova de Gaia,41.12564,-8.60481,13.47,22.0,1,1
 REP-VNG-00096|VNG-00096-01,REP-VNG-00096,REPSOL Portuguesa Lda,"Av. Da República, n.º 1435",Vila Nova de Gaia,41.12564,-8.60481,13.47,22.0,1,1
 REP-VNG-00097|VNG-00097-01,REP-VNG-00097,REPSOL Portuguesa Lda,"Av. Da República, n.º 1435",Vila Nova de Gaia,41.12564,-8.60481,13.47,22.0,1,1
@@ -572,8 +572,8 @@ GLP-VNG-00120|VNG-00120-01,GLP-VNG-00120,Galp Power OPC,"R. Teixeira Lopes, 114"
 GLP-VNG-00120|VNG-00120-02,GLP-VNG-00120,Galp Power OPC,"R. Teixeira Lopes, 114",Vila Nova de Gaia,41.127617,-8.612871,13.55,22.0,1,1
 ATL-VNG-00171|VNG-00171-01,ATL-VNG-00171,Atlante,Rua de Bombeiros Voluntários de Coimbrões 99,Vila Nova de Gaia,41.12928,-8.62994,13.56,60.0,0,1
 ATL-VNG-00171|VNG-00171-02,ATL-VNG-00171,Atlante,Rua de Bombeiros Voluntários de Coimbrões 99,Vila Nova de Gaia,41.12928,-8.62994,13.56,50.0,0,1
-ATL-VNG-00168|VNG-00168-01,ATL-VNG-00168,Atlante,Rua da Quinta do Castro 44,Vila Nova de Gaia,41.12958,-8.65192,13.59,60.0,0,1
-ATL-VNG-00168|VNG-00168-02,ATL-VNG-00168,Atlante,Rua da Quinta do Castro 44,Vila Nova de Gaia,41.12958,-8.65192,13.59,50.0,0,1
+ATL-VNG-00168|VNG-00168-01,ATL-VNG-00168,"Atlante Infra Portugal, S.A",Rua da Quinta do Castro 44,Vila Nova de Gaia,41.12958,-8.65192,13.59,60.0,0,1
+ATL-VNG-00168|VNG-00168-02,ATL-VNG-00168,"Atlante Infra Portugal, S.A",Rua da Quinta do Castro 44,Vila Nova de Gaia,41.12958,-8.65192,13.59,50.0,0,1
 GLP-VNG-00081|VNG-00081-01,GLP-VNG-00081,Galp Power OPC,Rua Escola Central 910,Vila Nova de Gaia,41.11004,-8.55247,13.6,60.0,0,1
 GLP-VNG-00081|VNG-00081-02,GLP-VNG-00081,Galp Power OPC,Rua Escola Central 910,Vila Nova de Gaia,41.11004,-8.55247,13.6,60.0,0,1
 GLP-VFR-00071|VFR-00071-01,GLP-VFR-00071,Galp Power OPC,"R. Fornos 156 4525, Guisande",Santa Maria da Feira,40.97528,-8.484656,13.61,22.0,1,1
@@ -583,9 +583,9 @@ EDP-VNG-90013|PT-EDP-EVNG-90013-2,EDP-VNG-90013,EDP Comercial,Avenida de Beira M
 GLP-VNG-00195|VNG-00195-01,GLP-VNG-00195,Galp Power OPC,Rua 14 de Outubro,Vila Nova de Gaia,41.126766,-8.600557,13.68,50.0,0,1
 GLP-VNG-00195|VNG-00195-02,GLP-VNG-00195,Galp Power OPC,Rua 14 de Outubro,Vila Nova de Gaia,41.126766,-8.600557,13.68,50.0,0,1
 GLP-VNG-00195|VNG-00195-03,GLP-VNG-00195,Galp Power OPC,Rua 14 de Outubro,Vila Nova de Gaia,41.126766,-8.600557,13.68,43.0,1,1
-ATL-VNG-00172|VNG-00172-01,ATL-VNG-00172,Atlante,Avenida da República 1174,Vila Nova de Gaia,41.12781,-8.60574,13.69,50.0,0,1
-ATL-VNG-00172|VNG-00172-02,ATL-VNG-00172,Atlante,Avenida da República 1174,Vila Nova de Gaia,41.12781,-8.60574,13.69,60.0,0,1
-ATL-VNG-00172|VNG-00172-03,ATL-VNG-00172,Atlante,Avenida da República 1174,Vila Nova de Gaia,41.12781,-8.60574,13.69,22.0,1,1
+ATL-VNG-00172|VNG-00172-01,ATL-VNG-00172,"Atlante Infra Portugal, S.A",Avenida da República 1174,Vila Nova de Gaia,41.12781,-8.60574,13.69,50.0,0,1
+ATL-VNG-00172|VNG-00172-02,ATL-VNG-00172,"Atlante Infra Portugal, S.A",Avenida da República 1174,Vila Nova de Gaia,41.12781,-8.60574,13.69,60.0,0,1
+ATL-VNG-00172|VNG-00172-03,ATL-VNG-00172,"Atlante Infra Portugal, S.A",Avenida da República 1174,Vila Nova de Gaia,41.12781,-8.60574,13.69,22.0,1,1
 EDP-VNG-00068|PT-EDP-EVNG-00068-1,EDP-VNG-00068,EDP Comercial,Av. Dom João II 1701,Vila Nova de Gaia,41.126415,-8.597795,13.7,120.0,0,1
 EDP-VNG-00068|PT-EDP-EVNG-00068-2,EDP-VNG-00068,EDP Comercial,Av. Dom João II 1701,Vila Nova de Gaia,41.126415,-8.597795,13.7,120.0,0,1
 EDP-VNG-00068|PT-EDP-EVNG-00068-3,EDP-VNG-00068,EDP Comercial,Av. Dom João II 1701,Vila Nova de Gaia,41.126415,-8.597795,13.7,22.0,1,1
@@ -601,9 +601,9 @@ IBD-VNG-00205|VNG-00205-01,IBD-VNG-00205,"Iberdrola Clientes Portugal, Unipessoa
 IBD-VNG-00205|VNG-00205-02,IBD-VNG-00205,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua do Emissor,Vila Nova de Gaia,41.131226,-8.64537,13.75,22.0,1,1
 IBD-VNG-00206|VNG-00206-01,IBD-VNG-00206,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua do Emissor,Vila Nova de Gaia,41.131226,-8.64537,13.75,22.0,1,1
 IBD-VNG-00206|VNG-00206-02,IBD-VNG-00206,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua do Emissor,Vila Nova de Gaia,41.131226,-8.64537,13.75,22.0,1,1
-FCT-VFR-00090|497,FCT-VFR-00090,Iberdrola | BP Pulse,"Rua de Fornos, n. 370 4525-323 Guisande",Santa Maria da Feira,40.978283,-8.481294,13.79,150.0,0,1
-FCT-VFR-00090|498,FCT-VFR-00090,Iberdrola | BP Pulse,"Rua de Fornos, n. 370 4525-323 Guisande",Santa Maria da Feira,40.978283,-8.481294,13.79,80.0,0,1
-FCT-VFR-00090|499,FCT-VFR-00090,Iberdrola | BP Pulse,"Rua de Fornos, n. 370 4525-323 Guisande",Santa Maria da Feira,40.978283,-8.481294,13.79,150.0,0,1
+FCT-VFR-00090|497,FCT-VFR-00090,Iberdrola | bp pulse,"Rua de Fornos, n. 370 4525-323 Guisande",Santa Maria da Feira,40.978283,-8.481294,13.79,150.0,0,1
+FCT-VFR-00090|498,FCT-VFR-00090,Iberdrola | bp pulse,"Rua de Fornos, n. 370 4525-323 Guisande",Santa Maria da Feira,40.978283,-8.481294,13.79,80.0,0,1
+FCT-VFR-00090|499,FCT-VFR-00090,Iberdrola | bp pulse,"Rua de Fornos, n. 370 4525-323 Guisande",Santa Maria da Feira,40.978283,-8.481294,13.79,150.0,0,1
 GLP-VFR-00021|VFR-00021-01,GLP-VFR-00021,Galp Power OPC,"Rua da Amizade, Escapães",Santa Maria da Feira,40.92219,-8.521223,13.83,22.0,1,1
 GLP-VFR-00021|VFR-00021-02,GLP-VFR-00021,Galp Power OPC,"Rua da Amizade, Escapães",Santa Maria da Feira,40.92219,-8.521223,13.83,22.0,1,1
 HRZ-VNG-90001|VNG-90001-1,HRZ-VNG-90001,"Powerdot, S.A",Rua das Camélias,Vila Nova de Gaia,41.129135,-8.605518,13.84,3.7,1,1
@@ -1118,9 +1118,9 @@ CAP-PRT-00066|PRT-00066-01,CAP-PRT-00066,Capwatt Services,"Avenida da Boavista, 
 CAP-PRT-00066|PRT-00066-02,CAP-PRT-00066,Capwatt Services,"Avenida da Boavista, 1277",Porto,41.15934,-8.63896,16.87,22.0,1,1
 EDP-PRT-00040|PT-EDP-EPRT-00040-1,EDP-PRT-00040,EDP Comercial,Praça de Mouzinho de Albuquerque 2,Porto,41.159187,-8.630389,16.88,22.0,1,1
 EDP-PRT-00040|PT-EDP-EPRT-00040-2,EDP-PRT-00040,EDP Comercial,Praça de Mouzinho de Albuquerque 2,Porto,41.159187,-8.630389,16.88,22.0,1,1
-ATL-PRT-00283|PRT-00283-01,ATL-PRT-00283,Atlante,Avenida da Boavista 1349,Porto,41.15947,-8.63905,16.89,50.0,0,1
-ATL-PRT-00283|PRT-00283-02,ATL-PRT-00283,Atlante,Avenida da Boavista 1349,Porto,41.15947,-8.63905,16.89,60.0,0,1
-ATL-PRT-00283|PRT-00283-03,ATL-PRT-00283,Atlante,Avenida da Boavista 1349,Porto,41.15947,-8.63905,16.89,22.0,1,1
+ATL-PRT-00283|PRT-00283-01,ATL-PRT-00283,"Atlante Infra Portugal, S.A",Avenida da Boavista 1349,Porto,41.15947,-8.63905,16.89,50.0,0,1
+ATL-PRT-00283|PRT-00283-02,ATL-PRT-00283,"Atlante Infra Portugal, S.A",Avenida da Boavista 1349,Porto,41.15947,-8.63905,16.89,60.0,0,1
+ATL-PRT-00283|PRT-00283-03,ATL-PRT-00283,"Atlante Infra Portugal, S.A",Avenida da Boavista 1349,Porto,41.15947,-8.63905,16.89,22.0,1,1
 TRK-SJM-00027|SJM-00027-01,TRK-SJM-00027,WOWPLUG,Av. Eng.º Arantes de Oliveira,São João da Madeira,40.898907,-8.500429,16.89,22.0,1,1
 TRK-SJM-00027|SJM-00027-02,TRK-SJM-00027,WOWPLUG,Av. Eng.º Arantes de Oliveira,São João da Madeira,40.898907,-8.500429,16.89,22.0,1,1
 GLP-VFR-00048|VFR-00048-01,GLP-VFR-00048,Galp Power OPC,"R. António José Paiva e Sousa, Romariz",Santa Maria da Feira,40.94286,-8.458451,16.93,22.0,1,1
@@ -1138,8 +1138,8 @@ CNT-0250PL0001|0250PL0001.02,CNT-0250PL0001,"Modelo Continente Hipermercados, S.
 CNT-0250PR0002|0250PR0002.01,CNT-0250PR0002,"Modelo Continente Hipermercados, S.A.",Parque Coberto - Piso -1,,41.145382,-8.552795,17.01,120.0,0,1
 CNT-0250PR0002|0250PR0002.02,CNT-0250PR0002,"Modelo Continente Hipermercados, S.A.",Parque Coberto - Piso -1,,41.145382,-8.552795,17.01,50.0,0,1
 CNT-0250PR0002|0250PR0002.03,CNT-0250PR0002,"Modelo Continente Hipermercados, S.A.",Parque Coberto - Piso -1,,41.145382,-8.552795,17.01,120.0,0,1
-ATL-GDM-00062|GDM-00062-01,ATL-GDM-00062,Atlante,R. José Saramago,Gondomar,41.138348,-8.535542,17.02,60.0,0,1
-ATL-GDM-00062|GDM-00062-02,ATL-GDM-00062,Atlante,R. José Saramago,Gondomar,41.138348,-8.535542,17.02,60.0,0,1
+ATL-GDM-00062|GDM-00062-01,ATL-GDM-00062,"Atlante Infra Portugal, S.A",R. José Saramago,Gondomar,41.138348,-8.535542,17.02,60.0,0,1
+ATL-GDM-00062|GDM-00062-02,ATL-GDM-00062,"Atlante Infra Portugal, S.A",R. José Saramago,Gondomar,41.138348,-8.535542,17.02,60.0,0,1
 ATL-SJM-00019|SJM-00019-01,ATL-SJM-00019,Atlante,R. António Nicolau Costa 60,São João da Madeira,40.89507,-8.502673,17.07,50.0,0,1
 ATL-SJM-00019|SJM-00019-02,ATL-SJM-00019,Atlante,R. António Nicolau Costa 60,São João da Madeira,40.89507,-8.502673,17.07,60.0,0,1
 ATL-SJM-00019|SJM-00019-03,ATL-SJM-00019,Atlante,R. António Nicolau Costa 60,São João da Madeira,40.89507,-8.502673,17.07,22.0,1,1
@@ -1183,9 +1183,9 @@ HRZ-PRT-00194|PRT-00194-01,HRZ-PRT-00194,"Powerdot, S.A",Av. da Boavista 2528,Po
 HRZ-PRT-00194|PRT-00194-02,HRZ-PRT-00194,"Powerdot, S.A",Av. da Boavista 2528,Porto,41.162216,-8.653339,17.22,22.0,1,1
 EDP-PRT-00179|PT-EDP-EPRT-00179-1,EDP-PRT-00179,EDP Comercial,Avenida Boavista 1,Porto,41.162285,-8.653863,17.23,120.0,0,1
 EDP-PRT-00179|PT-EDP-EPRT-00179-2,EDP-PRT-00179,EDP Comercial,Avenida Boavista 1,Porto,41.162285,-8.653863,17.23,60.0,0,1
-GLP-PRT-00314|PRT-00314-01,GLP-PRT-00314,Galp Power OPC,"Avenida Fernão Magalhães, n.º 1009",Porto,41.158394,-8.593606,17.23,22.0,1,1
-GLP-PRT-00314|PRT-00314-02,GLP-PRT-00314,Galp Power OPC,"Avenida Fernão Magalhães, n.º 1009",Porto,41.158394,-8.593606,17.23,50.0,0,1
-GLP-PRT-00314|PRT-00314-03,GLP-PRT-00314,Galp Power OPC,"Avenida Fernão Magalhães, n.º 1009",Porto,41.158394,-8.593606,17.23,50.0,0,1
+GLP-PRT-00314|PRT-00314-01,GLP-PRT-00314,Galp Power,"Avenida Fernão Magalhães, n.º 1009",Porto,41.158394,-8.593606,17.23,22.0,1,1
+GLP-PRT-00314|PRT-00314-02,GLP-PRT-00314,Galp Power,"Avenida Fernão Magalhães, n.º 1009",Porto,41.158394,-8.593606,17.23,50.0,0,1
+GLP-PRT-00314|PRT-00314-03,GLP-PRT-00314,Galp Power,"Avenida Fernão Magalhães, n.º 1009",Porto,41.158394,-8.593606,17.23,50.0,0,1
 HRZ-PRT-00145|PRT-00145-01,HRZ-PRT-00145,"Powerdot, S.A","Tv. de Antero de Quental, 360",Porto,41.160957,-8.610623,17.24,7.4,1,1
 HRZ-PRT-00145|PRT-00145-02,HRZ-PRT-00145,"Powerdot, S.A","Tv. de Antero de Quental, 360",Porto,41.160957,-8.610623,17.24,7.4,1,1
 TRK-SJM-00033|SJM-00033-01,TRK-SJM-00033,WOWPLUG,Rua Teixeira de Pascoais - Escola EB 2/3,São João da Madeira,40.897285,-8.496269,17.27,22.0,1,1
@@ -1453,9 +1453,9 @@ EDP-PRT-00189|PT-EDP-EPRT-00189-1,EDP-PRT-00189,EDP Comercial,RUA ENG FERREIRA D
 EDP-PRT-00190|PT-EDP-EPRT-00190-1,EDP-PRT-00190,EDP Comercial,RUA ENG FERREIRA DIAS 729,Porto,41.17545,-8.645543,18.67,22.0,1,1
 EDP-PRT-00191|PT-EDP-EPRT-00191-1,EDP-PRT-00191,EDP Comercial,RUA ENG FERREIRA DIAS 730,Porto,41.175465,-8.645564,18.67,7.4,1,1
 EDP-PRT-00192|PT-EDP-EPRT-00192-1,EDP-PRT-00192,EDP Comercial,RUA ENG FERREIRA DIAS 731,Porto,41.17548,-8.645584,18.67,7.4,1,1
-GLP-SJM-00050|SJM-00050-01,GLP-SJM-00050,Galp Power OPC,"Avenida Doutor Renato Araújo, n.º 865",São João da Madeira,40.884796,-8.489392,18.67,22.0,1,1
-GLP-SJM-00050|SJM-00050-02,GLP-SJM-00050,Galp Power OPC,"Avenida Doutor Renato Araújo, n.º 865",São João da Madeira,40.884796,-8.489392,18.67,50.0,0,1
-GLP-SJM-00050|SJM-00050-03,GLP-SJM-00050,Galp Power OPC,"Avenida Doutor Renato Araújo, n.º 865",São João da Madeira,40.884796,-8.489392,18.67,50.0,0,1
+GLP-SJM-00050|SJM-00050-01,GLP-SJM-00050,Galp Power,"Avenida Doutor Renato Araújo, n.º 865",São João da Madeira,40.884796,-8.489392,18.67,22.0,1,1
+GLP-SJM-00050|SJM-00050-02,GLP-SJM-00050,Galp Power,"Avenida Doutor Renato Araújo, n.º 865",São João da Madeira,40.884796,-8.489392,18.67,50.0,0,1
+GLP-SJM-00050|SJM-00050-03,GLP-SJM-00050,Galp Power,"Avenida Doutor Renato Araújo, n.º 865",São João da Madeira,40.884796,-8.489392,18.67,50.0,0,1
 MOO-PRT-00160|PRT-00160-01,MOO-PRT-00160,MOON,"Rua Engenheiro Ferreira Dias, 840",Porto,41.17552,-8.64641,18.68,180.0,0,1
 MOO-PRT-00160|PRT-00160-02,MOO-PRT-00160,MOON,"Rua Engenheiro Ferreira Dias, 840",Porto,41.17552,-8.64641,18.68,22.0,1,1
 HRZ-PRT-00360|PRT-00360-01,HRZ-PRT-00360,"Powerdot, S.A",R. Leonardo Coimbra 152,Porto,41.174557,-8.610011,18.75,100.0,0,1
@@ -1473,8 +1473,8 @@ PRI-PRT-00244|PRT-00244-01,PRI-PRT-00244,"Prio.E Mobility Solutions, Lda",R. das
 PRI-PRT-00244|PRT-00244-02,PRI-PRT-00244,"Prio.E Mobility Solutions, Lda",R. das Linhas de Torres Lote 1,Porto,41.169502,-8.5723,18.9,180.0,0,1
 PRI-PRT-00243|PRT-00243-01,PRI-PRT-00243,"Prio.E Mobility Solutions, Lda",R. das Linhas de Torres Lote 1,Porto,41.169567,-8.572347,18.91,60.0,0,1
 PRI-PRT-00243|PRT-00243-02,PRI-PRT-00243,"Prio.E Mobility Solutions, Lda",R. das Linhas de Torres Lote 1,Porto,41.169567,-8.572347,18.91,60.0,0,1
-ATL-PRT-00334|PRT-00334-01,ATL-PRT-00334,Atlante,R. Jorge Gigante 64,Porto,41.176743,-8.616811,18.92,60.0,0,1
-ATL-PRT-00334|PRT-00334-02,ATL-PRT-00334,Atlante,R. Jorge Gigante 64,Porto,41.176743,-8.616811,18.92,60.0,0,1
+ATL-PRT-00334|PRT-00334-01,ATL-PRT-00334,"Atlante Infra Portugal, S.A",R. Jorge Gigante 64,Porto,41.176743,-8.616811,18.92,60.0,0,1
+ATL-PRT-00334|PRT-00334-02,ATL-PRT-00334,"Atlante Infra Portugal, S.A",R. Jorge Gigante 64,Porto,41.176743,-8.616811,18.92,60.0,0,1
 PRI-PRT-00105|PRT-00105-1,PRI-PRT-00105,"Prio.E Mobility Solutions, Lda",Rua Engenheiro Ferreira Dias,Porto,41.177673,-8.648548,18.92,22.0,1,1
 PRI-PRT-00105|PRT-00105-2,PRI-PRT-00105,"Prio.E Mobility Solutions, Lda",Rua Engenheiro Ferreira Dias,Porto,41.177673,-8.648548,18.92,22.0,1,1
 PRI-PRT-00217|PRT-00217-01,PRI-PRT-00217,"Prio.E Mobility Solutions, Lda",PRIO - Rua Engenheiro Ferreira Dias,Porto,41.17773,-8.648566,18.93,50.0,0,1
@@ -1596,9 +1596,9 @@ CNT-1984PR0002|1984PR0002.01,CNT-1984PR0002,"Modelo Continente Hipermercados, S.
 CNT-1984PR0002|1984PR0002.02,CNT-1984PR0002,"Modelo Continente Hipermercados, S.A.",Avenida Villagarcia de Arosa 993,Matosinhos,41.17936,-8.680681,19.39,50.0,0,1
 CNT-1984PR0003|1984PR0003.01,CNT-1984PR0003,,Avenida Villagarcia de Arosa 993,Matosinhos,41.17936,-8.680681,19.39,50.0,0,1
 CNT-1984PR0003|1984PR0003.02,CNT-1984PR0003,,Avenida Villagarcia de Arosa 993,Matosinhos,41.17936,-8.680681,19.39,50.0,0,1
-FCT-PRT-00368|412,FCT-PRT-00368,Iberdrola | BP Pulse,Estrada da Circunvalação,Porto,41.182186,-8.64664,19.42,150.0,0,1
-FCT-PRT-00368|413,FCT-PRT-00368,Iberdrola | BP Pulse,Estrada da Circunvalação,Porto,41.182186,-8.64664,19.42,80.0,0,1
-FCT-PRT-00368|414,FCT-PRT-00368,Iberdrola | BP Pulse,Estrada da Circunvalação,Porto,41.182186,-8.64664,19.42,150.0,0,1
+FCT-PRT-00368|412,FCT-PRT-00368,Iberdrola | bp pulse,Estrada da Circunvalação,Porto,41.182186,-8.64664,19.42,150.0,0,1
+FCT-PRT-00368|413,FCT-PRT-00368,Iberdrola | bp pulse,Estrada da Circunvalação,Porto,41.182186,-8.64664,19.42,80.0,0,1
+FCT-PRT-00368|414,FCT-PRT-00368,Iberdrola | bp pulse,Estrada da Circunvalação,Porto,41.182186,-8.64664,19.42,150.0,0,1
 CNT-3739PL0001|3739PL0001.01,CNT-3739PL0001,"Modelo Continente Hipermercados, S.A.",Rua do Amial 831,Porto,41.18132,-8.615298,19.44,22.0,1,1
 CNT-3739PL0001|3739PL0001.02,CNT-3739PL0001,"Modelo Continente Hipermercados, S.A.",Rua do Amial 831,Porto,41.18132,-8.615298,19.44,22.0,1,1
 CNT-3739PR0002|3739PR0002.01,CNT-3739PR0002,"Modelo Continente Hipermercados, S.A.",Rua do Amial 831,Porto,41.18132,-8.615223,19.44,120.0,0,1
@@ -1760,8 +1760,8 @@ GLP-MTS-00184|MTS-00184-02,GLP-MTS-00184,Galp Power OPC,Avenida Antýnio Domingu
 GLP-MTS-00184|MTS-00184-03,GLP-MTS-00184,Galp Power OPC,Avenida Antýnio Domingues dos Santos,Matosinhos,41.186035,-8.659953,19.9,43.0,1,1
 CNT-0235PL0001|0235PL0001.01,CNT-0235PL0001,"Modelo Continente Hipermercados, S.A.",Av. Dr. Domingos Gonçalves de Sá,Gondomar,41.174583,-8.555116,19.91,22.0,1,1
 CNT-0235PL0001|0235PL0001.02,CNT-0235PL0001,"Modelo Continente Hipermercados, S.A.",Av. Dr. Domingos Gonçalves de Sá,Gondomar,41.174583,-8.555116,19.91,22.0,1,1
-FCT-MTS-00175|295,FCT-MTS-00175,Iberdrola | BP Pulse,Amieira - Via Norte,Matosinhos,41.186172,-8.624266,19.91,50.0,0,1
-FCT-MTS-00175|296,FCT-MTS-00175,Iberdrola | BP Pulse,Amieira - Via Norte,Matosinhos,41.186172,-8.624266,19.91,50.0,0,1
+FCT-MTS-00175|295,FCT-MTS-00175,Iberdrola | bp pulse,Amieira - Via Norte,Matosinhos,41.186172,-8.624266,19.91,50.0,0,1
+FCT-MTS-00175|296,FCT-MTS-00175,Iberdrola | bp pulse,Amieira - Via Norte,Matosinhos,41.186172,-8.624266,19.91,50.0,0,1
 REP-GDM-00013|GDM-00013-01,REP-GDM-00013,REPSOL Portuguesa Lda,"Rua Fernão de Magalhães, 431",Gondomar,41.17309,-8.550395,19.91,50.0,0,1
 REP-GDM-00013|GDM-00013-02,REP-GDM-00013,REPSOL Portuguesa Lda,"Rua Fernão de Magalhães, 431",Gondomar,41.17309,-8.550395,19.91,50.0,0,1
 REP-GDM-00013|GDM-00013-03,REP-GDM-00013,REPSOL Portuguesa Lda,"Rua Fernão de Magalhães, 431",Gondomar,41.17309,-8.550395,19.91,43.0,1,1
@@ -1774,13 +1774,13 @@ CNT-0235PR0002|0235PR0002.03,CNT-0235PR0002,"Modelo Continente Hipermercados, S.
 GLP-GDM-00058|GDM-00058-01,GLP-GDM-00058,Galp Power OPC,Rua da Boavista,Gondomar,41.175182,-8.556696,19.93,50.0,0,1
 GLP-GDM-00058|GDM-00058-02,GLP-GDM-00058,Galp Power OPC,Rua da Boavista,Gondomar,41.175182,-8.556696,19.93,50.0,0,1
 GLP-GDM-00058|GDM-00058-03,GLP-GDM-00058,Galp Power OPC,Rua da Boavista,Gondomar,41.175182,-8.556696,19.93,43.0,1,1
-FCT-MTS-00177|288,FCT-MTS-00177,Iberdrola | BP Pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,150.0,0,1
-FCT-MTS-00177|289,FCT-MTS-00177,Iberdrola | BP Pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,80.0,0,1
-FCT-MTS-00177|290,FCT-MTS-00177,Iberdrola | BP Pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,150.0,0,1
-FCT-MTS-00178|291,FCT-MTS-00178,Iberdrola | BP Pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,50.0,0,1
-FCT-MTS-00178|292,FCT-MTS-00178,Iberdrola | BP Pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,50.0,0,1
-FCT-MTS-00179|293,FCT-MTS-00179,Iberdrola | BP Pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,50.0,0,1
-FCT-MTS-00179|294,FCT-MTS-00179,Iberdrola | BP Pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,50.0,0,1
+FCT-MTS-00177|288,FCT-MTS-00177,Iberdrola | bp pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,150.0,0,1
+FCT-MTS-00177|289,FCT-MTS-00177,Iberdrola | bp pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,80.0,0,1
+FCT-MTS-00177|290,FCT-MTS-00177,Iberdrola | bp pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,150.0,0,1
+FCT-MTS-00178|291,FCT-MTS-00178,Iberdrola | bp pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,50.0,0,1
+FCT-MTS-00178|292,FCT-MTS-00178,Iberdrola | bp pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,50.0,0,1
+FCT-MTS-00179|293,FCT-MTS-00179,Iberdrola | bp pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,50.0,0,1
+FCT-MTS-00179|294,FCT-MTS-00179,Iberdrola | bp pulse,"Rua de Goa, n 2",Matosinhos,41.18429,-8.681722,19.94,50.0,0,1
 IBD-MTS-00037|MTS-00037-01,IBD-MTS-00037,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua Goa 2,Matosinhos,41.18432,-8.681518,19.94,20.0,0,1
 IBD-MTS-00037|MTS-00037-02,IBD-MTS-00037,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua Goa 2,Matosinhos,41.18432,-8.681518,19.94,20.0,0,1
 HRZ-GDM-90001|GDM-90001-01,HRZ-GDM-90001,"Powerdot, S.A",Avenida Do Rio Tinto,Gondomar,41.176945,-8.56111,19.99,11.0,1,1
@@ -1797,9 +1797,9 @@ HLX-OAZ-00024|OAZ-00024-02,HLX-OAZ-00024,"Helexia II Energy Services, Lda.",RUA 
 HLX-OAZ-00024|OAZ-00024-03,HLX-OAZ-00024,"Helexia II Energy Services, Lda.",RUA PADRE PEREIRA DA COSTA S/N,Oliveira de Azeméis,40.87907,-8.470776,20.22,50.0,0,1
 EDP-MTS-00170|PT-EDP-EMTS-00170-1,EDP-MTS-00170,EDP Comercial,R. Maria Feliciana 100,Matosinhos,41.187798,-8.597406,20.37,7.4,1,1
 EDP-MTS-00170|PT-EDP-EMTS-00170-2,EDP-MTS-00170,EDP Comercial,R. Maria Feliciana 100,Matosinhos,41.187798,-8.597406,20.37,7.4,1,1
-ATL-MTS-00172|MTS-00172-01,ATL-MTS-00172,Atlante,Rua Nova dos Fogueteiros 564,Matosinhos,41.19108,-8.63685,20.41,50.0,0,1
-ATL-MTS-00172|MTS-00172-02,ATL-MTS-00172,Atlante,Rua Nova dos Fogueteiros 564,Matosinhos,41.19108,-8.63685,20.41,60.0,0,1
-ATL-MTS-00172|MTS-00172-03,ATL-MTS-00172,Atlante,Rua Nova dos Fogueteiros 564,Matosinhos,41.19108,-8.63685,20.41,22.0,1,1
+ATL-MTS-00172|MTS-00172-01,ATL-MTS-00172,"Atlante Infra Portugal, S.A",Rua Nova dos Fogueteiros 564,Matosinhos,41.19108,-8.63685,20.41,50.0,0,1
+ATL-MTS-00172|MTS-00172-02,ATL-MTS-00172,"Atlante Infra Portugal, S.A",Rua Nova dos Fogueteiros 564,Matosinhos,41.19108,-8.63685,20.41,60.0,0,1
+ATL-MTS-00172|MTS-00172-03,ATL-MTS-00172,"Atlante Infra Portugal, S.A",Rua Nova dos Fogueteiros 564,Matosinhos,41.19108,-8.63685,20.41,22.0,1,1
 MLT-MTS-00001|MTS-00001-01,MLT-MTS-00001,Galp | Mobiletric,LARGO JOSÉ SANTOS LEÇA 4450-718 MATOSINHOS,Matosinhos,41.186935,-8.693703,20.42,50.0,0,1
 MLT-MTS-00001|MTS-00001-02,MLT-MTS-00001,Galp | Mobiletric,LARGO JOSÉ SANTOS LEÇA 4450-718 MATOSINHOS,Matosinhos,41.186935,-8.693703,20.42,50.0,0,1
 MLT-MTS-00001|MTS-00001-03,MLT-MTS-00001,Galp | Mobiletric,LARGO JOSÉ SANTOS LEÇA 4450-718 MATOSINHOS,Matosinhos,41.186935,-8.693703,20.42,43.0,1,1
@@ -1887,8 +1887,8 @@ CNT-1004PR0003|1004PR0003.02,CNT-1004PR0003,"Modelo Continente Hipermercados, S.
 CNT-1004PR0003|1004PR0003.03,CNT-1004PR0003,"Modelo Continente Hipermercados, S.A.",Rua Mainça 697,Leça do Balio,41.200382,-8.621374,21.5,120.0,0,1
 EDP-MTS-00128|PT-EDP-EMTS-00128-1,EDP-MTS-00128,EDP Comercial,LUGAR DE GONÇALVES 1,Matosinhos,41.19856,-8.683134,21.53,11.0,1,1
 EDP-MTS-00128|PT-EDP-EMTS-00128-2,EDP-MTS-00128,EDP Comercial,LUGAR DE GONÇALVES 1,Matosinhos,41.19856,-8.683134,21.53,11.0,1,1
-GLP-MTS-00025|MTS-00025-01,GLP-MTS-00025,Galp Power OPC,Makro Matosinhos,Matosinhos,41.201702,-8.625567,21.62,22.0,1,1
-GLP-MTS-00025|MTS-00025-02,GLP-MTS-00025,Galp Power OPC,Makro Matosinhos,Matosinhos,41.201702,-8.625567,21.62,22.0,1,1
+GLP-MTS-00025|MTS-00025-01,GLP-MTS-00025,Galp Power OPC,Makro Matosinhos,Matosinhos,41.201702,-8.625567,21.62,22.0,1,0
+GLP-MTS-00025|MTS-00025-02,GLP-MTS-00025,Galp Power OPC,Makro Matosinhos,Matosinhos,41.201702,-8.625567,21.62,22.0,1,0
 GLP-MTS-00026|MTS-00026-01,GLP-MTS-00026,Galp Power OPC,R. Arroteia,Matosinhos,41.201702,-8.625508,21.62,22.0,1,1
 GLP-MTS-00026|MTS-00026-02,GLP-MTS-00026,Galp Power OPC,R. Arroteia,Matosinhos,41.201702,-8.625508,21.62,22.0,1,1
 GLG-GDM-00030|GDM-00030-01,GLG-GDM-00030,Galpgeste,"RUA DOM AFONSO HENRIQUES, KM 1,8",Gondomar,41.195953,-8.576209,21.64,120.0,0,1
@@ -1900,8 +1900,8 @@ ATL-MAI-00090|MAI-00090-02,ATL-MAI-00090,"Atlante Infra Portugal, S.A",Rua São 
 GLP-MAI-00073|MAI-00073-01,GLP-MAI-00073,Galp Power OPC,"Rua Quinta da Palmeira,",Maia,41.197628,-8.574982,21.84,50.0,0,1
 GLP-MAI-00073|MAI-00073-02,GLP-MAI-00073,Galp Power OPC,"Rua Quinta da Palmeira,",Maia,41.197628,-8.574982,21.84,50.0,0,1
 GLP-MAI-00073|MAI-00073-03,GLP-MAI-00073,Galp Power OPC,"Rua Quinta da Palmeira,",Maia,41.197628,-8.574982,21.84,43.0,1,1
-GLG-MTS-00093|MTS-00093-01,GLG-MTS-00093,Galpgeste,"A4 Grande Porto,Lanço Sendim",Matosinhos,41.20439,-8.64026,21.88,90.0,0,1
-GLG-MTS-00093|MTS-00093-02,GLG-MTS-00093,Galpgeste,"A4 Grande Porto,Lanço Sendim",Matosinhos,41.20439,-8.64026,21.88,90.0,0,1
+GLG-MTS-00093|MTS-00093-01,GLG-MTS-00093,Galp Gest,"A4 Grande Porto,Lanço Sendim",Matosinhos,41.20439,-8.64026,21.88,90.0,0,1
+GLG-MTS-00093|MTS-00093-02,GLG-MTS-00093,Galp Gest,"A4 Grande Porto,Lanço Sendim",Matosinhos,41.20439,-8.64026,21.88,90.0,0,1
 ZUP-MTS-00207|MTS-00207-01,ZUP-MTS-00207,Zunder Portugal,Fil Park C.E. R. Santos Dias 1121 H,Matosinhos,41.203053,-8.608873,21.9,400.0,0,1
 ZUP-MTS-00207|MTS-00207-02,ZUP-MTS-00207,Zunder Portugal,Fil Park C.E. R. Santos Dias 1121 H,Matosinhos,41.203053,-8.608873,21.9,400.0,0,1
 ZUP-MTS-00208|MTS-00208-01,ZUP-MTS-00208,Zunder Portugal,Fil Park C.E. R. Santos Dias 1121 H,Matosinhos,41.203053,-8.608873,21.9,400.0,0,1
@@ -1920,9 +1920,9 @@ IBD-MTS-00196|MTS-00196-01,IBD-MTS-00196,"Iberdrola Clientes Portugal, Unipessoa
 IBD-MTS-00196|MTS-00196-02,IBD-MTS-00196,"Iberdrola Clientes Portugal, Unipessoal, Lda","Rua das Icas, 307",Matosinhos,41.200863,-8.695034,21.96,22.0,1,1
 GLG-MTS-00092|MTS-00092-01,GLG-MTS-00092,Galpgeste,IP4,Matosinhos,41.20564,-8.63986,22.02,90.0,0,1
 GLG-MTS-00092|MTS-00092-02,GLG-MTS-00092,Galpgeste,IP4,Matosinhos,41.20564,-8.63986,22.02,90.0,0,1
-GLP-OAZ-00022|OAZ-00022-01,GLP-OAZ-00022,Galp Power OPC,"Rua Joaquim Silva Landeau, Lações",Oliveira de Azeméis,40.852486,-8.478004,22.02,22.0,1,1
-GLP-OAZ-00022|OAZ-00022-02,GLP-OAZ-00022,Galp Power OPC,"Rua Joaquim Silva Landeau, Lações",Oliveira de Azeméis,40.852486,-8.478004,22.02,50.0,0,1
-GLP-OAZ-00022|OAZ-00022-03,GLP-OAZ-00022,Galp Power OPC,"Rua Joaquim Silva Landeau, Lações",Oliveira de Azeméis,40.852486,-8.478004,22.02,50.0,0,1
+GLP-OAZ-00022|OAZ-00022-01,GLP-OAZ-00022,Galp Power,"Rua Joaquim Silva Landeau, Lações",Oliveira de Azeméis,40.852486,-8.478004,22.02,22.0,1,1
+GLP-OAZ-00022|OAZ-00022-02,GLP-OAZ-00022,Galp Power,"Rua Joaquim Silva Landeau, Lações",Oliveira de Azeméis,40.852486,-8.478004,22.02,50.0,0,1
+GLP-OAZ-00022|OAZ-00022-03,GLP-OAZ-00022,Galp Power,"Rua Joaquim Silva Landeau, Lações",Oliveira de Azeméis,40.852486,-8.478004,22.02,50.0,0,1
 GLG-MTS-00111|MTS-00111-01,GLG-MTS-00111,Galpgeste,R. Belchior Robles,Matosinhos,41.201054,-8.698582,22.05,90.0,0,1
 GLG-MTS-00111|MTS-00111-02,GLG-MTS-00111,Galpgeste,R. Belchior Robles,Matosinhos,41.201054,-8.698582,22.05,90.0,0,1
 CNT-4828PL0001|4828PL0001.01,CNT-4828PL0001,"Modelo Continente Hipermercados, S.A.",Parque Exterior - Carport,Leça da Palmeira,41.20133,-8.699847,22.1,22.0,1,1
@@ -1976,8 +1976,8 @@ GLP-MTS-00080|MTS-00080-01,GLP-MTS-00080,Galp Power OPC,Av. Dr. Óscar Lopes,Mat
 GLP-MTS-00080|MTS-00080-02,GLP-MTS-00080,Galp Power OPC,Av. Dr. Óscar Lopes,Matosinhos,41.208885,-8.687457,22.72,7.4,1,1
 GLP-MTS-00081|MTS-00081-01,GLP-MTS-00081,Galp Power OPC,Av. Dr. Óscar Lopes,Matosinhos,41.208885,-8.687399,22.72,7.4,1,1
 GLP-MTS-00081|MTS-00081-02,GLP-MTS-00081,Galp Power OPC,Av. Dr. Óscar Lopes,Matosinhos,41.208885,-8.687399,22.72,7.4,1,1
-GLP-MTS-00074|MTS-00074-01,GLP-MTS-00074,Galp Power OPC,Av. Dr. Óscar Lopes,Matosinhos,41.20917,-8.68799,22.76,60.0,0,1
-GLP-MTS-00074|MTS-00074-02,GLP-MTS-00074,Galp Power OPC,Av. Dr. Óscar Lopes,Matosinhos,41.20917,-8.68799,22.76,60.0,0,1
+GLP-MTS-00074|MTS-00074-01,GLP-MTS-00074,Galp Power,Av. Dr. Óscar Lopes,Matosinhos,41.20917,-8.68799,22.76,60.0,0,1
+GLP-MTS-00074|MTS-00074-02,GLP-MTS-00074,Galp Power,Av. Dr. Óscar Lopes,Matosinhos,41.20917,-8.68799,22.76,60.0,0,1
 GLP-MTS-00075|MTS-00075-01,GLP-MTS-00075,Galp Power OPC,Av. Dr. Óscar Lopes,Matosinhos,41.20917,-8.68799,22.76,22.0,1,1
 GLP-MTS-00075|MTS-00075-02,GLP-MTS-00075,Galp Power OPC,Av. Dr. Óscar Lopes,Matosinhos,41.20917,-8.68799,22.76,22.0,1,1
 GLP-MTS-00076|MTS-00076-01,GLP-MTS-00076,Galp Power OPC,Av. Dr. Óscar Lopes,Matosinhos,41.20917,-8.68799,22.76,22.0,1,1
@@ -2078,8 +2078,8 @@ EDP-MAI-00064|PT-EDP-EMAI-00064-1,EDP-MAI-00064,EDP Comercial,RUA DR CARLOS FER 
 EDP-MAI-00064|PT-EDP-EMAI-00064-2,EDP-MAI-00064,EDP Comercial,RUA DR CARLOS FER SILVA 1,Maia,41.215347,-8.601261,23.34,22.0,1,1
 EDP-VLG-00021|PT-EDP-EVLG-00021-1,EDP-VLG-00021,EDP Comercial,KFC - Ermesinde 1,Valongo,41.20579,-8.549377,23.34,120.0,0,1
 EDP-VLG-00021|PT-EDP-EVLG-00021-2,EDP-VLG-00021,EDP Comercial,KFC - Ermesinde 1,Valongo,41.20579,-8.549377,23.34,60.0,0,1
-ATL-VLG-00061|VLG-00061-01,ATL-VLG-00061,Atlante,Rua da Passagem,Valongo,41.18798,-8.49822,23.35,100.0,0,1
-ATL-VLG-00061|VLG-00061-02,ATL-VLG-00061,Atlante,Rua da Passagem,Valongo,41.18798,-8.49822,23.35,100.0,0,1
+ATL-VLG-00061|VLG-00061-01,ATL-VLG-00061,"Atlante Infra Portugal, S.A",Rua da Passagem,Valongo,41.18798,-8.49822,23.35,100.0,0,1
+ATL-VLG-00061|VLG-00061-02,ATL-VLG-00061,"Atlante Infra Portugal, S.A",Rua da Passagem,Valongo,41.18798,-8.49822,23.35,100.0,0,1
 IBD-VLG-00013|VLG-00013-01,IBD-VLG-00013,"Iberdrola Clientes Portugal, Unipessoal, Lda",Avenida Oliveira Zina,Valongo,41.19148,-8.50489,23.41,22.0,1,1
 IBD-VLG-00013|VLG-00013-02,IBD-VLG-00013,"Iberdrola Clientes Portugal, Unipessoal, Lda",Avenida Oliveira Zina,Valongo,41.19148,-8.50489,23.41,22.0,1,1
 HLX-OAZ-00016|OAZ-00016-01,HLX-OAZ-00016,"Helexia II Energy Services, Lda.",Rua Padre Alirio de Mello,Oliveira de Azeméis,40.88387,-8.414724,23.46,50.0,0,1
@@ -2163,9 +2163,9 @@ PRI-MTS-00120|MTS-00120-01,PRI-MTS-00120,"Prio.E Mobility Solutions, Lda",R. Dom
 PRI-MTS-00120|MTS-00120-02,PRI-MTS-00120,"Prio.E Mobility Solutions, Lda",R. Dom Marcos da Cruz 2013,Matosinhos,41.21824,-8.695011,23.86,60.0,0,1
 PRI-MTS-00121|MTS-00121-01,PRI-MTS-00121,"Prio.E Mobility Solutions, Lda",R. Dom Marcos da Cruz 2013,Matosinhos,41.218346,-8.694799,23.86,180.0,0,1
 PRI-MTS-00121|MTS-00121-02,PRI-MTS-00121,"Prio.E Mobility Solutions, Lda",R. Dom Marcos da Cruz 2013,Matosinhos,41.218346,-8.694799,23.86,180.0,0,1
-ATL-VLG-00032|VLG-00032-01,ATL-VLG-00032,Atlante,Gaveto - Praceta de Moçambique,Valongo,41.213104,-8.558668,23.87,22.0,1,1
-ATL-VLG-00032|VLG-00032-02,ATL-VLG-00032,Atlante,Gaveto - Praceta de Moçambique,Valongo,41.213104,-8.558668,23.87,50.0,0,1
-ATL-VLG-00032|VLG-00032-03,ATL-VLG-00032,Atlante,Gaveto - Praceta de Moçambique,Valongo,41.213104,-8.558668,23.87,50.0,0,1
+ATL-VLG-00032|VLG-00032-01,ATL-VLG-00032,"Atlante Infra Portugal, S.A",Gaveto - Praceta de Moçambique,Valongo,41.213104,-8.558668,23.87,22.0,1,1
+ATL-VLG-00032|VLG-00032-02,ATL-VLG-00032,"Atlante Infra Portugal, S.A",Gaveto - Praceta de Moçambique,Valongo,41.213104,-8.558668,23.87,50.0,0,1
+ATL-VLG-00032|VLG-00032-03,ATL-VLG-00032,"Atlante Infra Portugal, S.A",Gaveto - Praceta de Moçambique,Valongo,41.213104,-8.558668,23.87,50.0,0,1
 IBD-VLG-00058|VLG-00058-01,IBD-VLG-00058,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua José Joaquim Ribeiro Teles,Valongo,41.21064,-8.547722,23.89,22.0,1,1
 IBD-VLG-00058|VLG-00058-02,IBD-VLG-00058,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua José Joaquim Ribeiro Teles,Valongo,41.21064,-8.547722,23.89,22.0,1,1
 IBD-VLG-00057|VLG-00057-01,IBD-VLG-00057,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua José Joaquim Ribeiro Teles,Valongo,41.210667,-8.547678,23.9,22.0,1,1
@@ -2195,9 +2195,9 @@ GLP-VLG-00051|VLG-00051-02,GLP-VLG-00051,Galp Power OPC,Rua Professor Joaquim Te
 GLP-VLG-00051|VLG-00051-03,GLP-VLG-00051,Galp Power OPC,Rua Professor Joaquim Teixeira n. 41/71,Valongo,41.212887,-8.550475,24.05,50.0,0,1
 HGP-VLG-00030|VLG-00030-01,HGP-VLG-00030,"High Green Power, Unipessoal Lda.",R. Gil Vicente 75,Valongo,41.213715,-8.550507,24.14,22.0,1,1
 HGP-VLG-00031|VLG-00031-01,HGP-VLG-00031,"High Green Power, Unipessoal Lda.",R. Gil Vicente 75,Valongo,41.213715,-8.550507,24.14,22.0,1,1
-ATL-MAI-00042|MAI-00042-01,ATL-MAI-00042,Atlante,R. 5 de Outubro 84,Maia,41.225506,-8.612922,24.34,22.0,1,1
-ATL-MAI-00042|MAI-00042-02,ATL-MAI-00042,Atlante,R. 5 de Outubro 84,Maia,41.225506,-8.612922,24.34,50.0,0,1
-ATL-MAI-00042|MAI-00042-03,ATL-MAI-00042,Atlante,R. 5 de Outubro 84,Maia,41.225506,-8.612922,24.34,50.0,0,1
+ATL-MAI-00042|MAI-00042-01,ATL-MAI-00042,"Atlante Infra Portugal, S.A",R. 5 de Outubro 84,Maia,41.225506,-8.612922,24.34,22.0,1,1
+ATL-MAI-00042|MAI-00042-02,ATL-MAI-00042,"Atlante Infra Portugal, S.A",R. 5 de Outubro 84,Maia,41.225506,-8.612922,24.34,50.0,0,1
+ATL-MAI-00042|MAI-00042-03,ATL-MAI-00042,"Atlante Infra Portugal, S.A",R. 5 de Outubro 84,Maia,41.225506,-8.612922,24.34,50.0,0,1
 ATL-VLG-00034|VLG-00034-01,ATL-VLG-00034,Atlante,"Lugar Campo Barreiro, Susão, R. Dom Pedro IV",Valongo,41.201904,-8.50662,24.36,50.0,0,1
 ATL-VLG-00034|VLG-00034-02,ATL-VLG-00034,Atlante,"Lugar Campo Barreiro, Susão, R. Dom Pedro IV",Valongo,41.201904,-8.50662,24.36,60.0,0,1
 ATL-VLG-00034|VLG-00034-03,ATL-VLG-00034,Atlante,"Lugar Campo Barreiro, Susão, R. Dom Pedro IV",Valongo,41.201904,-8.50662,24.36,22.0,1,1
@@ -2284,28 +2284,28 @@ MOT-VLC-00015|VLC-00015-01,MOT-VLC-00015,Mota-Engil Renewing,AVENIDA DOS POUSADO
 MOT-VLC-00015|VLC-00015-02,MOT-VLC-00015,Mota-Engil Renewing,AVENIDA DOS POUSADOS S/N CODAL,Vale de Cambra,40.857,-8.413,25.44,22.0,1,1
 EDP-MAI-00051|PT-EDP-EMAI-00051-1,EDP-MAI-00051,EDP Comercial,Av. Dom Manuel II 1385,Maia,41.236042,-8.61565,25.49,120.0,0,1
 EDP-MAI-00051|PT-EDP-EMAI-00051-2,EDP-MAI-00051,EDP Comercial,Av. Dom Manuel II 1385,Maia,41.236042,-8.61565,25.49,120.0,0,1
-FCT-MAI-00078|76,FCT-MAI-00078,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
-FCT-MAI-00078|77,FCT-MAI-00078,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
-FCT-MAI-00079|78,FCT-MAI-00079,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
-FCT-MAI-00079|79,FCT-MAI-00079,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
-FCT-MAI-00080|80,FCT-MAI-00080,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
-FCT-MAI-00080|81,FCT-MAI-00080,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
-FCT-MAI-00081|82,FCT-MAI-00081,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
-FCT-MAI-00081|83,FCT-MAI-00081,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
+FCT-MAI-00078|76,FCT-MAI-00078,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
+FCT-MAI-00078|77,FCT-MAI-00078,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
+FCT-MAI-00079|78,FCT-MAI-00079,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
+FCT-MAI-00079|79,FCT-MAI-00079,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
+FCT-MAI-00080|80,FCT-MAI-00080,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
+FCT-MAI-00080|81,FCT-MAI-00080,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
+FCT-MAI-00081|82,FCT-MAI-00081,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
+FCT-MAI-00081|83,FCT-MAI-00081,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.236664,-8.652171,25.49,400.0,0,1
 HRZ-PRD-90002|PRD-90002-1,HRZ-PRD-90002,"Powerdot, S.A",R. Central da Gandra,Paredes,41.183296,-8.445467,25.5,22.0,1,1
 HRZ-PRD-90002|PRD-90002-2,HRZ-PRD-90002,"Powerdot, S.A",R. Central da Gandra,Paredes,41.183296,-8.445467,25.5,22.0,1,1
 CIR-PRD-00006|PRD-00006-01,CIR-PRD-00006,"Circuitos Energy Solutions, Lda.","Rua Central de Gandra, 1460",Paredes,41.1852,-8.44838,25.51,22.0,1,1
 CIR-PRD-00006|PRD-00006-02,CIR-PRD-00006,"Circuitos Energy Solutions, Lda.","Rua Central de Gandra, 1460",Paredes,41.1852,-8.44838,25.51,22.0,1,1
 CIR-PRD-00007|PRD-00007-01,CIR-PRD-00007,"Circuitos Energy Solutions, Lda.","Rua Central de Gandra, 1460",Paredes,41.1852,-8.44838,25.51,50.0,0,1
 CIR-PRD-00007|PRD-00007-02,CIR-PRD-00007,"Circuitos Energy Solutions, Lda.","Rua Central de Gandra, 1460",Paredes,41.1852,-8.44838,25.51,50.0,0,1
-FCT-MAI-00082|84,FCT-MAI-00082,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
-FCT-MAI-00082|85,FCT-MAI-00082,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
-FCT-MAI-00083|86,FCT-MAI-00083,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
-FCT-MAI-00083|87,FCT-MAI-00083,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
-FCT-MAI-00084|88,FCT-MAI-00084,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
-FCT-MAI-00084|89,FCT-MAI-00084,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
-FCT-MAI-00085|90,FCT-MAI-00085,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
-FCT-MAI-00085|91,FCT-MAI-00085,Iberdrola | BP Pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
+FCT-MAI-00082|84,FCT-MAI-00082,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
+FCT-MAI-00082|85,FCT-MAI-00082,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
+FCT-MAI-00083|86,FCT-MAI-00083,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
+FCT-MAI-00083|87,FCT-MAI-00083,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
+FCT-MAI-00084|88,FCT-MAI-00084,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
+FCT-MAI-00084|89,FCT-MAI-00084,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
+FCT-MAI-00085|90,FCT-MAI-00085,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
+FCT-MAI-00085|91,FCT-MAI-00085,Iberdrola | bp pulse,A41 Sublanço Alipor,Maia,41.23679,-8.6541395,25.51,400.0,0,1
 EDP-PRD-00018|PT-EDP-EPRD-00018-1,EDP-PRD-00018,EDP Comercial,Burger King Gandra 1,Paredes,41.182674,-8.44294,25.58,120.0,0,1
 EDP-PRD-00018|PT-EDP-EPRD-00018-2,EDP-PRD-00018,EDP Comercial,Burger King Gandra 1,Paredes,41.182674,-8.44294,25.58,62.5,0,1
 CNT-7214PL0001|7214PL0001.01,CNT-7214PL0001,"Modelo Continente Hipermercados, S.A.",R. Central da Gandra 1162,Paredes,41.18274,-8.442574,25.61,22.0,1,1
@@ -2342,9 +2342,9 @@ IOY-ETR-00026|ETR-00026-76,IOY-ETR-00026,IONITY GmbH,N109,Estarreja,40.780674,-8
 PRI-VLG-00004|VLG-00004-01,PRI-VLG-00004,"Prio.E Mobility Solutions, Lda",Rua da Argila,Valongo,41.23105,-8.537671,26.31,50.0,0,1
 PRI-VLG-00005|VLG-00005-01,PRI-VLG-00005,"Prio.E Mobility Solutions, Lda",Rua da Argila,Valongo,41.23121,-8.537671,26.33,22.0,1,1
 PRI-VLG-00005|VLG-00005-02,PRI-VLG-00005,"Prio.E Mobility Solutions, Lda",Rua da Argila,Valongo,41.23121,-8.537671,26.33,22.0,1,1
-FCT-MAI-00052|279,FCT-MAI-00052,Iberdrola | BP Pulse,Via Doutor Francisco SA Carneiro,Maia,41.24512,-8.629794,26.43,150.0,0,1
-FCT-MAI-00052|280,FCT-MAI-00052,Iberdrola | BP Pulse,Via Doutor Francisco SA Carneiro,Maia,41.24512,-8.629794,26.43,80.0,0,1
-FCT-MAI-00052|281,FCT-MAI-00052,Iberdrola | BP Pulse,Via Doutor Francisco SA Carneiro,Maia,41.24512,-8.629794,26.43,150.0,0,1
+FCT-MAI-00052|279,FCT-MAI-00052,Iberdrola | bp pulse,Via Doutor Francisco SA Carneiro,Maia,41.24512,-8.629794,26.43,150.0,0,1
+FCT-MAI-00052|280,FCT-MAI-00052,Iberdrola | bp pulse,Via Doutor Francisco SA Carneiro,Maia,41.24512,-8.629794,26.43,80.0,0,1
+FCT-MAI-00052|281,FCT-MAI-00052,Iberdrola | bp pulse,Via Doutor Francisco SA Carneiro,Maia,41.24512,-8.629794,26.43,150.0,0,1
 MOT-VLC-00016|VLC-00016-01,MOT-VLC-00016,Mota-Engil Renewing,RUA DE VILA CHA S/N RELVA VALE DE CAMBRA,Vale de Cambra,40.855213,-8.399431,26.44,22.0,1,1
 MOT-VLC-00016|VLC-00016-02,MOT-VLC-00016,Mota-Engil Renewing,RUA DE VILA CHA S/N RELVA VALE DE CAMBRA,Vale de Cambra,40.855213,-8.399431,26.44,22.0,1,1
 GLP-VLG-00046|VLG-00046-01,GLP-VLG-00046,Galp Power OPC,"R. Cerâmica 130, 4445-416 Alfena",Valongo,41.23308,-8.539653,26.47,120.0,0,1
@@ -2408,8 +2408,8 @@ ATL-ETR-00027|ETR-00027-01,ATL-ETR-00027,Atlante,Travessa da Arrotinha,Estarreja
 ATL-ETR-00027|ETR-00027-02,ATL-ETR-00027,Atlante,Travessa da Arrotinha,Estarreja,40.769917,-8.56998,27.1,120.0,0,1
 ATL-ETR-00028|ETR-00028-01,ATL-ETR-00028,Atlante,Travessa da Arrotinha,Estarreja,40.769917,-8.56998,27.1,120.0,0,1
 ATL-ETR-00028|ETR-00028-02,ATL-ETR-00028,Atlante,Travessa da Arrotinha,Estarreja,40.769917,-8.56998,27.1,120.0,0,1
-GLP-VLG-00038|VLG-00038-01,GLP-VLG-00038,Galp Power OPC,E.N. 105,Valongo,41.23802,-8.532692,27.18,180.0,0,1
-GLP-VLG-00038|VLG-00038-02,GLP-VLG-00038,Galp Power OPC,E.N. 105,Valongo,41.23802,-8.532692,27.18,180.0,0,1
+GLP-VLG-00038|VLG-00038-01,GLP-VLG-00038,Galp Power,E.N. 105,Valongo,41.23802,-8.532692,27.18,180.0,0,1
+GLP-VLG-00038|VLG-00038-02,GLP-VLG-00038,Galp Power,E.N. 105,Valongo,41.23802,-8.532692,27.18,180.0,0,1
 MOT-VLC-00020|VLC-00020-01,MOT-VLC-00020,Mota-Engil Renewing,"Rua Dr. Domingos Almeida Brandão, Nº S/N,",Vale de Cambra,40.849373,-8.394249,27.19,22.0,1,1
 MOT-VLC-00020|VLC-00020-02,MOT-VLC-00020,Mota-Engil Renewing,"Rua Dr. Domingos Almeida Brandão, Nº S/N,",Vale de Cambra,40.849373,-8.394249,27.19,22.0,1,1
 MOT-VLC-00024|VLC-00024-01,MOT-VLC-00024,Mota-Engil Renewing,Rrua dos Carvalhos 3730,Vale de Cambra,40.85092,-8.392387,27.2,22.0,1,1
@@ -2441,9 +2441,9 @@ GLP-VLG-00052|VLG-00052-02,GLP-VLG-00052,Galp Power OPC,Rua 1. de Maio - Sao Vic
 GLP-VLG-00052|VLG-00052-03,GLP-VLG-00052,Galp Power OPC,Rua 1. de Maio - Sao Vicente de Alfena,Valongo,41.24,-8.529028,27.49,50.0,0,1
 CNT-A0105PL0001|A0105PL0001.01,CNT-A0105PL0001,"Modelo Continente Hipermercados, S.A.",R. Fonte Cova 94,Maia,41.25414,-8.615754,27.5,22.0,1,1
 CNT-A0105PL0001|A0105PL0001.02,CNT-A0105PL0001,"Modelo Continente Hipermercados, S.A.",R. Fonte Cova 94,Maia,41.25414,-8.615754,27.5,22.0,1,1
-GLP-VLC-00014|VLC-00014-01,GLP-VLC-00014,Galp Power OPC,"AVENIDA DOUTOR ANTÓNIO FONSECA,",Vale de Cambra,40.847477,-8.391347,27.51,22.0,1,1
-GLP-VLC-00014|VLC-00014-02,GLP-VLC-00014,Galp Power OPC,"AVENIDA DOUTOR ANTÓNIO FONSECA,",Vale de Cambra,40.847477,-8.391347,27.51,50.0,0,1
-GLP-VLC-00014|VLC-00014-03,GLP-VLC-00014,Galp Power OPC,"AVENIDA DOUTOR ANTÓNIO FONSECA,",Vale de Cambra,40.847477,-8.391347,27.51,50.0,0,1
+GLP-VLC-00014|VLC-00014-01,GLP-VLC-00014,Galp Power,"AVENIDA DOUTOR ANTÓNIO FONSECA,",Vale de Cambra,40.847477,-8.391347,27.51,22.0,1,1
+GLP-VLC-00014|VLC-00014-02,GLP-VLC-00014,Galp Power,"AVENIDA DOUTOR ANTÓNIO FONSECA,",Vale de Cambra,40.847477,-8.391347,27.51,50.0,0,1
+GLP-VLC-00014|VLC-00014-03,GLP-VLC-00014,Galp Power,"AVENIDA DOUTOR ANTÓNIO FONSECA,",Vale de Cambra,40.847477,-8.391347,27.51,50.0,0,1
 IBD-MAI-00058|MAI-00058-01,IBD-MAI-00058,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua Mestre Clara,Maia,41.254883,-8.651952,27.51,22.0,1,1
 IBD-MAI-00058|MAI-00058-02,IBD-MAI-00058,"Iberdrola Clientes Portugal, Unipessoal, Lda",Rua Mestre Clara,Maia,41.254883,-8.651952,27.51,22.0,1,1
 ATL-MAI-00041|MAI-00041-01,ATL-MAI-00041,"Atlante Infra Portugal, S.A","Rua Engº Frederico Ulrich, 3369",Maia,41.255318,-8.650096,27.56,22.0,1,1
@@ -2515,15 +2515,15 @@ HRZ-MRS-90001|MRS-90001-1,HRZ-MRS-90001,"Powerdot, S.A",Rua Urbanização da Aca
 HRZ-MRS-90001|MRS-90001-2,HRZ-MRS-90001,"Powerdot, S.A",Rua Urbanização da Acabada,Murtosa,40.75099,-8.648518,28.54,22.0,1,1
 MOT-VLC-00017|VLC-00017-01,MOT-VLC-00017,Mota-Engil Renewing,AVENIDA PADRE JOAQUIM VALENTE MARTINGO S/N,Vale de Cambra,40.828568,-8.397623,28.54,22.0,1,1
 MOT-VLC-00017|VLC-00017-02,MOT-VLC-00017,Mota-Engil Renewing,AVENIDA PADRE JOAQUIM VALENTE MARTINGO S/N,Vale de Cambra,40.828568,-8.397623,28.54,22.0,1,1
-FCT-MRS-00005|727,FCT-MRS-00005,Iberdrola | BP Pulse,Av. do Emigrante 22 Monte,Murtosa,40.75017,-8.646296,28.63,50.0,0,1
-FCT-MRS-00005|728,FCT-MRS-00005,Iberdrola | BP Pulse,Av. do Emigrante 22 Monte,Murtosa,40.75017,-8.646296,28.63,50.0,0,1
-FCT-MRS-00006|729,FCT-MRS-00006,Iberdrola | BP Pulse,Av. do Emigrante 22 Monte,Murtosa,40.75017,-8.646296,28.63,150.0,0,1
-FCT-MRS-00006|730,FCT-MRS-00006,Iberdrola | BP Pulse,Av. do Emigrante 22 Monte,Murtosa,40.75017,-8.646296,28.63,150.0,0,1
+FCT-MRS-00005|727,FCT-MRS-00005,Iberdrola | bp pulse,Av. do Emigrante 22 Monte,Murtosa,40.75017,-8.646296,28.63,50.0,0,1
+FCT-MRS-00005|728,FCT-MRS-00005,Iberdrola | bp pulse,Av. do Emigrante 22 Monte,Murtosa,40.75017,-8.646296,28.63,50.0,0,1
+FCT-MRS-00006|729,FCT-MRS-00006,Iberdrola | bp pulse,Av. do Emigrante 22 Monte,Murtosa,40.75017,-8.646296,28.63,150.0,0,1
+FCT-MRS-00006|730,FCT-MRS-00006,Iberdrola | bp pulse,Av. do Emigrante 22 Monte,Murtosa,40.75017,-8.646296,28.63,150.0,0,1
 GLP-MAI-90004|MAI-90004-01,GLP-MAI-90004,Galp Power OPC,Avenida de José da Silva Soares,Maia,41.264297,-8.61341,28.64,22.0,1,1
 GLP-MAI-90004|MAI-90004-02,GLP-MAI-90004,Galp Power OPC,Avenida de José da Silva Soares,Maia,41.264297,-8.61341,28.64,22.0,1,1
-ATL-MAI-00043|MAI-00043-01,ATL-MAI-00043,Atlante,"R. Eng. Frederico Ulrich 15,",Maia,41.2649,-8.615254,28.69,22.0,1,1
-ATL-MAI-00043|MAI-00043-02,ATL-MAI-00043,Atlante,"R. Eng. Frederico Ulrich 15,",Maia,41.2649,-8.615254,28.69,50.0,0,1
-ATL-MAI-00043|MAI-00043-03,ATL-MAI-00043,Atlante,"R. Eng. Frederico Ulrich 15,",Maia,41.2649,-8.615254,28.69,50.0,0,1
+ATL-MAI-00043|MAI-00043-01,ATL-MAI-00043,"Atlante Infra Portugal, S.A","R. Eng. Frederico Ulrich 15,",Maia,41.2649,-8.615254,28.69,22.0,1,1
+ATL-MAI-00043|MAI-00043-02,ATL-MAI-00043,"Atlante Infra Portugal, S.A","R. Eng. Frederico Ulrich 15,",Maia,41.2649,-8.615254,28.69,50.0,0,1
+ATL-MAI-00043|MAI-00043-03,ATL-MAI-00043,"Atlante Infra Portugal, S.A","R. Eng. Frederico Ulrich 15,",Maia,41.2649,-8.615254,28.69,50.0,0,1
 HRZ-ETR-90003|ETR-90003-1,HRZ-ETR-90003,"Powerdot, S.A",Rua José Mendonça,Estarreja,40.754333,-8.570639,28.78,22.0,1,1
 HRZ-ETR-90003|ETR-90003-2,HRZ-ETR-90003,"Powerdot, S.A",Rua José Mendonça,Estarreja,40.754333,-8.570639,28.78,22.0,1,1
 KLS-ETR-00015|ETR-00015-01,KLS-ETR-00015,KLC,Rua Dr. Souto Alves 134,Estarreja,40.754147,-8.568886,28.83,22.0,1,1
@@ -2578,3 +2578,9 @@ HLX-PRD-00034|PRD-00034-02,HLX-PRD-00034,"Helexia II Energy Services, Lda.",Aven
 HLX-PRD-00035|PRD-00035-01,HLX-PRD-00035,"Helexia II Energy Services, Lda.",Avenida dos Bombeiros Voluntarios s/n,Paredes,41.19225,-8.386675,29.59,11.0,1,1
 GLP-PNF-00026|PNF-00026-01,GLP-PNF-00026,Galp Power OPC,AV. Egas Moniz EM592,Penafiel,41.166187,-8.353254,29.88,120.0,0,1
 GLP-PNF-00026|PNF-00026-02,GLP-PNF-00026,Galp Power OPC,AV. Egas Moniz EM592,Penafiel,41.166187,-8.353254,29.88,120.0,0,1
+EDP-GDM-00071|PT-EDP-EGDM-00071-1,EDP-GDM-00071,EDP Comercial,Rua Serafim Pereira Coutinho 1,Gondomar,41.173756,-8.541884,20.26,120.0,0,1
+EDP-GDM-00071|PT-EDP-EGDM-00071-2,EDP-GDM-00071,EDP Comercial,Rua Serafim Pereira Coutinho 1,Gondomar,41.173756,-8.541884,20.26,120.0,0,1
+EDP-GDM-00072|PT-EDP-EGDM-00072-1,EDP-GDM-00072,EDP Comercial,Rua Serafim Pereira Coutinho 2,Gondomar,41.17387,-8.543253,20.22,60.0,0,1
+EDP-GDM-00072|PT-EDP-EGDM-00072-2,EDP-GDM-00072,EDP Comercial,Rua Serafim Pereira Coutinho 2,Gondomar,41.17387,-8.543253,20.22,60.0,0,1
+EDP-GDM-00072|PT-EDP-EGDM-00072-3,EDP-GDM-00072,EDP Comercial,Rua Serafim Pereira Coutinho 2,Gondomar,41.17387,-8.543253,20.22,22.0,1,1
+HGP-VLG-INTERMARCHE-00030|288,HGP-VLG-INTERMARCHE-00030,HighGreenPower,"Intermarché - Rua de Gil Vicente, 75",Valongo,41.214127,-8.551355,24.16,60.0,0,1
